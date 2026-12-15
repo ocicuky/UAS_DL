@@ -1,0 +1,1837 @@
+[
+  {
+    "question": "Berapa SKS minimal untuk mendaftar magang?",
+    "reference": "125 SKS",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        8
+      ]
+    ],
+    "model_response": "SKS minimal yang harus telah ditempuh mahasiswa untuk dapat mendaftar magang adalah **125 SKS** [1].",
+    "sources": [
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 8,
+        "pages": [
+          8
+        ],
+        "score": 0.032266458495966696
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 243,
+        "pages": [
+          243
+        ],
+        "score": 0.031818181818181815
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 190,
+        "pages": [
+          190,
+          191
+        ],
+        "score": 0.03159203980099502
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 13,
+        "pages": [
+          13
+        ],
+        "score": 0.029877369007803793
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 164,
+        "pages": [
+          164
+        ],
+        "score": 0.029857397504456328
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 9,
+        "pages": [
+          9
+        ],
+        "score": 0.029726775956284153
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 12,
+        "pages": [
+          12
+        ],
+        "score": 0.0293236301369863
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 190,
+        "pages": [
+          190,
+          191
+        ],
+        "score": 0.028370221327967807
+      }
+    ],
+    "retrieved_context": [
+      "7 | Pedoman Magang Program Studi Sistem Informasi UAJY BAB II KETENTUAN MAGANG 2.1. Syarat Magang Dalam pelaksanaan program magang, terdapat beberapa syarat terkait setiap bagian program magang, termasuk pendaftaran, pelaksanaan dan ujian magang sebagai berikut. 2.1.1. Syarat Pendaftaran Program Magang Terdapat beberapa syarat untuk dapat mengikuti pelaksanaan magang, sebagai berikut. 1. Mahasiswa pendaftar telah menempuh minimal 6 semester (akan menempuh semester ke 7). 2. Mahasiswa telah mendapatkan persetujuan proposal dari dosen pembimbing magang. 3. Mahasiswa berstatus aktif. 4. Mahasiswa telah menempuh minimal 125 SKS. 5. Data mahasiswa terdaftar di PDDIKTI dengan sesuai (nama pada PDDIKTI sama dengan nama di KTP). 6. Mahasiswa diwajibkan menjalani program secara penuh waktu (fulltime) 7. Mahasiswa pendaftar program magang tidak diperkenankan mengambil matakuliah apapun, kecuali Tu",
+      "a satu semester penuh, dengan total 16 SKS yang terdiri dari lima mata kuliah magang yang WAJIB diambil bersamaan. Persyaratan pelaksanaan Magang/Living Lab: • Telah lulus minimal 110 SKS yang diakui oleh Program Studi.",
+      " kegiatan Magang 9 IF2577703 Pengembangan Diri dan Adaptasi Profesional Diambil bersamaan dengan kegiatan Magang Khusus untuk kegiatan Magang 10 IF2578603 Inovasi Solusi Teknologi berbasis AI Min. Lulus 80 SKS Kegiatan Magang 1. Prasyarat untuk melaksanakan kegiatan magang adalah sebagai berikut: a. Telah mengikuti sosialisasi kegiatan magang yang diselenggarakan oleh Program Studi Sarjana Informatika Departemen Informatika Fakultas Teknologi Industri Universitas Atma Jaya Yogyakarta. b. Telah lulus minimal 110 SKS. c. Lulus mata kuliah Proyek Pengembangan Solusi Profesional minimal B. 2. Mahasiswa yang mengambil kegiatan Magang diwajibkan untuk mengambil kuliah : • IF2530703 Penulisan Proposal Tugas Akhir • IF2575603 Kepemimpinan dan Manajemen Tim dalam Profesi TI • IF2576603 Pemecahan Masalah dan Berpikir Kritis dalam Pengembangan Solusi TI • IF2577603 Pengembangan Diri dan Adaptasi Pr",
+      "12 | Pedoman Magang Program Studi Sistem Informasi UAJY BAB III PROSEDUR PENDAFTARAN, PELAKSANAAN, DAN UJIAN MAGANG 3.1. Prosedur Pra-Magang Dalam mengikuti magang, mahasiswa dapat mengikuti prosedur pada gambar 2 dan 3 agar terdaftar mengikuti magang. Secara singkat prosedur dinyatakan sebagai berikut. 1. Mahasiswa menghubungi instansi tempat magang, 2. Mahasiswa ajukan validasi kelayakan tempat magang dan pendaftaran tempat magang, jika belum terdaftar 3. Mahasiswa mendaftar di situs bimbingan sembari mengikuti seleksi di perusahaan 4. Selanjutnya mahasiswa menghadap kaprodi untuk meminta dosen pembimbing dengan membawa proposal magang. 5. Ka. Prodi dan dosen pembimbing meninjau dan verifikasi proposal magang 6. Jika dosen pembimbing menyetujui proposal tersebut, maka mahasiswa dapat mengajukan permohonan surat pengantar dari fakultas dan daftar KRS.",
+      "146 Buku Pedoman UAJY Sem. Kode MK. Nama Mata Kuliah SKS Total Prasyarat STIN58805 Tugas Akhir 5 IPK minimal 2,26 - Jumlah nilai D maksimal 25% dari seluruh mata kuliah yang telah diambil. - Nilai Pancasila, Agama, Pendidikan Kewarganegaraan, Bahasa Indonesia minimal C (*) Prasyarat diatur tersendiri (**) Syarat Kerja Praktik/ Magang: a. Telah menempuh minimal 90 SKS b. Telah mengikuti seminar (ujian) Kerja Praktik minimal 2 kali dalam waktu yang berbeda untuk 2 perusahaan yang berbeda c. Telah mengikuti sosialisasi Kerja Praktik yang diselenggarakan PSTI UAJY d. Pelaksanaan Kerja Praktik paling cepat setelah Ujian Akhir Semester kelima sejak pertama kali mahasiswa terdaftar Mata kuliah semester gasal akan ditawarkan pada semester gasal, dan mata kuliah semester genap akan ditawarkan pada semester genap. Pada beberapa mata kuliah, atas beberapa pertimbangan diputuskan untuk dibuka pada s",
+      "8 | Pedoman Magang Program Studi Sistem Informasi UAJY 2.1.3. Syarat Ujian Magang Terdapat beberapa syarat bagi mahasiswa agar dapat dinyatakan dapat mengikuti ujian magang 1. Mahasiswa menyerahkan lembar penilaian yang telah diisi oleh tempat magang dan surat keterangan telah menyelesaikan program magang dari tempat magang kepada fakultas dan logbook yang sudah ditandatangai serta di berikan stemple oleh institusi magang. 2. Mahasiswa mendaftar ujian magang setelah mendapat persetujuan dosen pembimbing. Jika mahasiswa mengikuti program magang, maka ujian yang diikuti adalah ujian TA dengan ketentuan yang telah diatur pada panduan TA. 2.2. Lowongan Magang Dalam pelaksanaan magang, mahasiswa perlu mengetahui informasi lowongan magang sebelum dapat mendaftar pada tempat magang. Berikut beberapa cara mendapatkan informasi magang: 1. Dari program studi. Informasi dari program studi dapat dip",
+      "11 | Pedoman Magang Program Studi Sistem Informasi UAJY *Hal yang berhubungan dengan mitra tempat pelaksanaan magang yang belum diatur dalam pedoman ini, dapat segera didiskusikan dengan Program studi untuk menghindari pembatalan/ magang tidak disetujui. 2.5. Waktu Magang Pelaksanaan Magang dianjurkan selama minimal 1 semester/ 5 bulan atau setara dengan minimal 720 jam kerja.",
+      "0 SKS 9 IF2567603 Keamanan Perangkat Lunak Min. lulus 80 SKS 10 IF2568603 Keamanan Mobile Min. lulus 80 SKS MATAKULIAH PILIHAN BEBAS No Kode MK Mata Kuliah (MK) Prasyarat Keterangan 1 IF2569603 Pengembangan Perangkat Lunak Berbasis IoT Min. Lulus 80 SKS 2 IF2570603 Pemrograman Paralel Min. Lulus 80 SKS 3 IF2571603 Pemodelan dan Simulasi Min. Lulus 80 SKS 4 IF2572603 Kapita Selekta Min. Lulus 80 SKS 5 IF2573603 Grafika Komputer Min. Lulus 80 SKS 6 IF2574603 Robotika Min. Lulus 80 SKS 7 IF2575703 Kepemimpinan dan Manajemen Tim dalam Profesi TI Diambil bersamaan dengan kegiatan Magang Khusus untuk kegiatan Magang 8 IF2576703 Pemecahan Masalah dan Berpikir Kritis dalam Pengembangan Solusi TI Diambil bersamaan dengan kegiatan Magang Khusus untuk kegiatan Magang 9 IF2577703 Pengembangan Diri dan Adaptasi Profesional Diambil bersamaan dengan kegiatan Magang Khusus untuk kegiatan Magang 10 IF257"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa kali bimbingan magang dengan dosen pembimbing?",
+    "reference": "8 kali",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        8
+      ]
+    ],
+    "model_response": "Mahasiswa harus melakukan bimbingan magang bersama dosen pembimbing sebanyak **8 kali** selama waktu pelaksanaan program magang. [5]",
+    "sources": [
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 18,
+        "pages": [
+          18
+        ],
+        "score": 0.03306010928961749
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 15,
+        "pages": [
+          15
+        ],
+        "score": 0.03306010928961749
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 13,
+        "pages": [
+          13
+        ],
+        "score": 0.03200204813108039
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 248,
+        "pages": [
+          248
+        ],
+        "score": 0.0315136476426799
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 8,
+        "pages": [
+          8
+        ],
+        "score": 0.03125
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "score": 0.029571646010002173
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 249,
+        "pages": [
+          249
+        ],
+        "score": 0.029211087420042643
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 18,
+        "pages": [
+          18
+        ],
+        "score": 0.02919863597612958
+      }
+    ],
+    "retrieved_context": [
+      " ke dosen pembimbing. 3. Dosen pembimbing menyetujui pengajuan ujian magang. Jika tidak disetujui, maka mahasiswa mengulang langkah 2. 4. Mahasiswa mendaftar ujian magang di situs bimbingan. 5. Mahasiswa melengkapi syarat ujian magang. 6. Dosen pembimbing menentukan jadwal ujian magang. 7. Program studi melakukan pengesahan jadwal ujian magang. 8. Tata usaha memverifikasi kelengkapan ujian magang.",
+      "14 | Pedoman Magang Program Studi Sistem Informasi UAJY 3.2. Prosedur Pelaksanaan Magang Dalam mengikuti magang, mahasiswa dapat mengikuti prosedur pada Gambar 4 dan Gambar 5 di bawah untuk melaksanakan magang. Secara singkat prosedur dinyatakan sebagai berikut. 1. Mahasiswa melaksanakan magang minimal 5 bulan di tempat magang. 2. Selama waktu magang tersebut, mahasiswa dibimbing oleh pembimbing lapangan, dan satu dosen pembimbing magang. 3. Bimbingan magang oleh dosen pembimbing dicatat melalui Sistem Bimbingan UAJY (https://bimbingan.uajy.ac.id). 4. Mahasiswa menyusun laporan kegiatan magang.",
+      "12 | Pedoman Magang Program Studi Sistem Informasi UAJY BAB III PROSEDUR PENDAFTARAN, PELAKSANAAN, DAN UJIAN MAGANG 3.1. Prosedur Pra-Magang Dalam mengikuti magang, mahasiswa dapat mengikuti prosedur pada gambar 2 dan 3 agar terdaftar mengikuti magang. Secara singkat prosedur dinyatakan sebagai berikut. 1. Mahasiswa menghubungi instansi tempat magang, 2. Mahasiswa ajukan validasi kelayakan tempat magang dan pendaftaran tempat magang, jika belum terdaftar 3. Mahasiswa mendaftar di situs bimbingan sembari mengikuti seleksi di perusahaan 4. Selanjutnya mahasiswa menghadap kaprodi untuk meminta dosen pembimbing dengan membawa proposal magang. 5. Ka. Prodi dan dosen pembimbing meninjau dan verifikasi proposal magang 6. Jika dosen pembimbing menyetujui proposal tersebut, maka mahasiswa dapat mengajukan permohonan surat pengantar dari fakultas dan daftar KRS.",
+      "nyusunan tesis melibatkan bimbingan intensif dari dua dosen pembimbing yang memiliki keahlian sesuai dengan topik penelitian. Pembimbing pertama berfokus pada pengembangan substansi ilmiah, seperti tinjauan literatur, perumusan masalah, dan analisis data, sementara pembimbing kedua",
+      "bkan menjalani program secara penuh waktu (fulltime) 7. Mahasiswa pendaftar program magang tidak diperkenankan mengambil matakuliah apapun, kecuali Tugas Akhir. 8. Diperbolehkan melakukan magang secara kelompok dengan syarat tugas yang diberikan ke masing-masing mahasiswa harus berbeda. 2.1.2. Syarat Pelaksanaan Program Magang Terdapat beberapa syarat dalam melaksanakan program magang sebagai berikut. 1. Mahasiswa melakukan bimbingan magang bersama dosen pembimbing magang sebanyak 8x selama waktu pelaksanaan program magang. 2. Mahasiswa mengisi progress book dan diverifikasi oleh pembimbing lapangan selama waktu pelaksanaan program magang. 3. Mahasiswa yang memilih mengambil program magang dan Tugas Akhir diwajibkan memiliki objek TA yang sama pada institusi dimana program magang dilaksanakan.",
+      "RAN MAGANG, VIDEO TESTIMONI 20 4.1. Penulisan Proposal Magang 21 4.2. Penulisan Laporan Magang 21 4.3. Video Testimoni Pembimbing Lapangan 22 LAMPIRAN-LAMPIRAN 22 Lampiran 1. Progress Book Magang pada situs bimbingan (bimbingan.uajy.ac.id) 23 Lampiran 2. Laporan bimbingan Magang pada situs bimbingan (bimbingan.uajy.ac.id) 24 Lampiran 3. Form Penilaian Pembimbing Lapangan 25 Lampiran 4. Proposal Magang 26 Lampiran 5. Laporan Magang 28 Lampiran 6. Topik Pembicaraan Video Testimoni 37",
+      " Proses penyusunan tesis melibatkan bimbingan intensif dari dua dosen pembimbing yang memiliki keahlian sesuai dengan topik penelitian. Pembimbing pertama berfokus pada pengembangan substansi ilmiah, seperti tinjauan literatur, perumusan masalah, dan analisis data, sementara pembimbing kedua memberikan arahan teknis, validasi metodologi, dan penulisan hasil penelitian. Dengan pendekatan kolaboratif ini, mahasiswa dipandu untuk menghasilkan tesis berkualitas tinggi yang sesuai dengan standar akademik dan siap untuk dipublikasikan. MIF2508103 - Kecerdasan Komputasional (3 SKS) Matakuliah ini dirancang untuk membekali mahasiswa dengan kemampuan menerapkan teori-teori kecerdasan komputasional dan mengembangkan sistem cerdas yang dapat diaplikasikan dalam kehidupan sehari-hari. Topik bahasan mencakup pengenalan sistem cerdas, machine learning, analisis sistem cerdas, dan arsitektur sistem cer",
+      "agang, maka ujian yang dilaksanakan adalah ujian pendadaran/ TA, yang seharusnya dapat dilakukan setelah menyelesaikan laporan TA. Berikut masing-masing prosedur sesuai programmnya yang harus diikuti sebelum melaksanakan ujian magang. 3.3.1. Ujian Magang Reguler Pada program magang reguler, ujian diadakan untuk mengetahui proses dan hasil dari pelaksanaan magang reguler yang telah dilalui. Berikut prosedur pelaksanaan ujian magang reguler di bawah ini. 1. Mahasiswa mengunggah ke One Drive: − Laporan magang yang telah disusun − Draft slide presentasi magang − Scan form penilaian pembimbing lapangan − Video testimoni pembimbing lapangan − Dokumen syarat lain jika diperlukan 2. Mahasiswa mengirim link dokumen magang dan mengajukan ujian magang ke dosen pembimbing. 3. Dosen pembimbing menyetujui pengajuan ujian magang. Jika tidak disetujui, maka mahasiswa mengulang langkah 2. 4. Mahasiswa me"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa jam kerja minimal magang?",
+    "reference": "720 jam",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        12
+      ]
+    ],
+    "model_response": "Jam kerja minimal magang adalah 720 jam kerja. [1]",
+    "sources": [
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 12,
+        "pages": [
+          12
+        ],
+        "score": 0.03333333333333333
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 15,
+        "pages": [
+          15
+        ],
+        "score": 0.031544957774465976
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 8,
+        "pages": [
+          8
+        ],
+        "score": 0.030776515151515152
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 243,
+        "pages": [
+          243
+        ],
+        "score": 0.030309988518943745
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 190,
+        "pages": [
+          190,
+          191
+        ],
+        "score": 0.030309988518943745
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 5,
+        "pages": [
+          5
+        ],
+        "score": 0.02964254577157803
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 11,
+        "pages": [
+          11
+        ],
+        "score": 0.0293236301369863
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 2,
+        "pages": [
+          2
+        ],
+        "score": 0.028790389395194696
+      }
+    ],
+    "retrieved_context": [
+      "11 | Pedoman Magang Program Studi Sistem Informasi UAJY *Hal yang berhubungan dengan mitra tempat pelaksanaan magang yang belum diatur dalam pedoman ini, dapat segera didiskusikan dengan Program studi untuk menghindari pembatalan/ magang tidak disetujui. 2.5. Waktu Magang Pelaksanaan Magang dianjurkan selama minimal 1 semester/ 5 bulan atau setara dengan minimal 720 jam kerja.",
+      "14 | Pedoman Magang Program Studi Sistem Informasi UAJY 3.2. Prosedur Pelaksanaan Magang Dalam mengikuti magang, mahasiswa dapat mengikuti prosedur pada Gambar 4 dan Gambar 5 di bawah untuk melaksanakan magang. Secara singkat prosedur dinyatakan sebagai berikut. 1. Mahasiswa melaksanakan magang minimal 5 bulan di tempat magang. 2. Selama waktu magang tersebut, mahasiswa dibimbing oleh pembimbing lapangan, dan satu dosen pembimbing magang. 3. Bimbingan magang oleh dosen pembimbing dicatat melalui Sistem Bimbingan UAJY (https://bimbingan.uajy.ac.id). 4. Mahasiswa menyusun laporan kegiatan magang.",
+      "7 | Pedoman Magang Program Studi Sistem Informasi UAJY BAB II KETENTUAN MAGANG 2.1. Syarat Magang Dalam pelaksanaan program magang, terdapat beberapa syarat terkait setiap bagian program magang, termasuk pendaftaran, pelaksanaan dan ujian magang sebagai berikut. 2.1.1. Syarat Pendaftaran Program Magang Terdapat beberapa syarat untuk dapat mengikuti pelaksanaan magang, sebagai berikut. 1. Mahasiswa pendaftar telah menempuh minimal 6 semester (akan menempuh semester ke 7). 2. Mahasiswa telah mendapatkan persetujuan proposal dari dosen pembimbing magang. 3. Mahasiswa berstatus aktif. 4. Mahasiswa telah menempuh minimal 125 SKS. 5. Data mahasiswa terdaftar di PDDIKTI dengan sesuai (nama pada PDDIKTI sama dengan nama di KTP). 6. Mahasiswa diwajibkan menjalani program secara penuh waktu (fulltime) 7. Mahasiswa pendaftar program magang tidak diperkenankan mengambil matakuliah apapun, kecuali Tu",
+      "a satu semester penuh, dengan total 16 SKS yang terdiri dari lima mata kuliah magang yang WAJIB diambil bersamaan. Persyaratan pelaksanaan Magang/Living Lab: • Telah lulus minimal 110 SKS yang diakui oleh Program Studi.",
+      " kegiatan Magang 9 IF2577703 Pengembangan Diri dan Adaptasi Profesional Diambil bersamaan dengan kegiatan Magang Khusus untuk kegiatan Magang 10 IF2578603 Inovasi Solusi Teknologi berbasis AI Min. Lulus 80 SKS Kegiatan Magang 1. Prasyarat untuk melaksanakan kegiatan magang adalah sebagai berikut: a. Telah mengikuti sosialisasi kegiatan magang yang diselenggarakan oleh Program Studi Sarjana Informatika Departemen Informatika Fakultas Teknologi Industri Universitas Atma Jaya Yogyakarta. b. Telah lulus minimal 110 SKS. c. Lulus mata kuliah Proyek Pengembangan Solusi Profesional minimal B. 2. Mahasiswa yang mengambil kegiatan Magang diwajibkan untuk mengambil kuliah : • IF2530703 Penulisan Proposal Tugas Akhir • IF2575603 Kepemimpinan dan Manajemen Tim dalam Profesi TI • IF2576603 Pemecahan Masalah dan Berpikir Kritis dalam Pengembangan Solusi TI • IF2577603 Pengembangan Diri dan Adaptasi Pr",
+      "4 | Pedoman Magang Program Studi Sistem Informasi UAJY BAB I PENDAHULUAN 1.1. Latar Belakang Program Magang merupakan sebuah program yang diwujudkan pada matakuliah magang di Program Studi Sistem Informasi, Fakultas Teknologi Industri, Universitas Atma Jaya Yogyakarta sebagai sarana agar mahasiswa memiliki kompetensi industri dan pengalaman bekerja. Program yang berlangsung selama minimal 1 semester ini memberikan pengalaman langsung di tempat kerja, sehingga mahasiswa dapat mempelajari dan mempraktekkan hardskills seperti kemampuan menganalisis, kemampuan menyelesaikan masalah dan kemampuan lainnya. Selain hardskills, melalui magang ini mahasiswa dapat memahami dan membentuk softskills di tempat kerja, seperti pemahaman mengenai etika profesi, pemahaman cara berkomunikasi yang baik, kepemimpinan, kreativitas, dan sebagainya. Adapun program magang merupakan sebuah matakuliah yang dilaksa",
+      "asikan ilmu yang diperoleh ke dalam konteks nyata di lapangan. Penugasan yang sesuai dengan kompetensi tersebut juga diharapkan dapat memberikan kontribusi positif bagi instansi atau perusahaan tempat magang berlangsung. 2.4. Tempat Magang Mahasiswa dapat melaksanakan program magang pada tempat magang dengan beberapa ketentuan sebagai berikut: 1. Pada dasarnya mitra magang harus cukup mapan dan memiliki kejelasan baik dari segi hukum, teknis, dan terorganisir dengan baik. 2. Memiliki badan hukum yang jelas: Perseroan Terbatas (PT) / Perseroan Komanditer (CV)/ Perguruan Tinggi/ organisasi pemerintah dengan lingkup minimal kota/kabupaten / Badan Usaha Milik Negara (BUMN). 3. Dari sisi teknis: mitra magang / departemen yang kegiatan bisnisnya berkaitan dengan analisis proses bisnis, digitalisasi, analisis sistem informasi, e-marketing (seperti social media marketing, digital marketing, cont",
+      "1 | Pedoman Magang Program Studi Sistem Informasi UAJY KATA PENGANTAR Magang atau Praktik Kerja Lapangan dalam program magang adalah suatu bentuk proses belajar yang dilaksanakan oleh Program Studi Sistem Informasi, Fakultas Teknologi Industri, Universitas Atma Jaya Yogyakarta bersama dengan mitra magang yang telah bekerjasama. Sebagai sebuah mata kuliah, magang ini diharapkan akan melengkapi kompetensi mahasiswa berupa keterampilan praktik dan etos kerja yang sesuai dengan tuntutan dunia kerja. Dengan magang ini diharapkan juga akan tercapai link and match antara Sistem Informasi UAJY sebagai lembaga pendidikan dengan dunia usaha dan instansi pemerintah sebagai pihak-pihak yang akan menggunakan lulusan dari lembaga pendidikan tinggi. Sebagai lembaga pendidikan, Sistem Informasi UAJY tidak akan bisa memberikan kompetensi praktis yang sesuai dengan kebutuhan dunia kerja. Sehingga kepeduli"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Apakah boleh magang di toko atau usaha perorangan?",
+    "reference": "Tidak boleh",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        11
+      ]
+    ],
+    "model_response": "Tidak boleh magang di toko atau usaha perorangan. Pedoman menyatakan bahwa mitra magang tidak boleh berupa usaha perorangan (PO/UD/Toko/Kios) [1].",
+    "sources": [
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 11,
+        "pages": [
+          11
+        ],
+        "score": 0.03333333333333333
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 11,
+        "pages": [
+          11
+        ],
+        "score": 0.031754032258064516
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 5,
+        "pages": [
+          5
+        ],
+        "score": 0.03125763125763126
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 2,
+        "pages": [
+          2
+        ],
+        "score": 0.029083245521601686
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 13,
+        "pages": [
+          13
+        ],
+        "score": 0.029030910609857977
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 12,
+        "pages": [
+          12
+        ],
+        "score": 0.028814262023217248
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 37,
+        "pages": [
+          37
+        ],
+        "score": 0.028484848484848488
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 18,
+        "pages": [
+          18
+        ],
+        "score": 0.0277569392348087
+      }
+    ],
+    "retrieved_context": [
+      "berkaitan dengan analisis proses bisnis, digitalisasi, analisis sistem informasi, e-marketing (seperti social media marketing, digital marketing, content creator), audit, pembangunan perangkat lunak (software development), perancangan perangkat lunak (software desain), pengujian perangkat lunak (software testing), UI/UX designer 4. Dari sisi organisasi: mitra magang mempunyai minimal 3 departemen yang berbeda yang dibuktikan melalui struktur organisasi. 5. Tidak diperbolehkan jenis mitra usaha perorangan (PO/UD/Toko/Kios), Firma (Fa), Koperasi, Pendidikan dasar dan menengah, LSM, Lembaga keagamaan (tempat ibadah).",
+      "asikan ilmu yang diperoleh ke dalam konteks nyata di lapangan. Penugasan yang sesuai dengan kompetensi tersebut juga diharapkan dapat memberikan kontribusi positif bagi instansi atau perusahaan tempat magang berlangsung. 2.4. Tempat Magang Mahasiswa dapat melaksanakan program magang pada tempat magang dengan beberapa ketentuan sebagai berikut: 1. Pada dasarnya mitra magang harus cukup mapan dan memiliki kejelasan baik dari segi hukum, teknis, dan terorganisir dengan baik. 2. Memiliki badan hukum yang jelas: Perseroan Terbatas (PT) / Perseroan Komanditer (CV)/ Perguruan Tinggi/ organisasi pemerintah dengan lingkup minimal kota/kabupaten / Badan Usaha Milik Negara (BUMN). 3. Dari sisi teknis: mitra magang / departemen yang kegiatan bisnisnya berkaitan dengan analisis proses bisnis, digitalisasi, analisis sistem informasi, e-marketing (seperti social media marketing, digital marketing, cont",
+      "rogram ini, permasalahan industri akan mengalir ke perguruan tinggi, kemudian secara tidak langsung bahan ajar dan pembelajaran dosen serta topik-topik riset di perguruan tinggi akan semakin relevan dengan dunia industri terkini. Pada program ini mahasiswa dapat menjalani program magang dan memiliki keterkaitan topik dengan tugas akhir. Dalam pengertian topik magang dan tugas akhir sama berarti topik berasal dari perusahaan / mitra tempat magang (Gambar 1). Sementara itu, Program magang pada skema reguler, mahasiswa boleh memiliki topik berbeda antara magang dan tugas akhir (Gambar 2). Selanjutnya, program magang di skema reguler memiliki bobot sama, yaitu 9 sks (magang 8 SKS + ujian magang 1 SKS).",
+      "1 | Pedoman Magang Program Studi Sistem Informasi UAJY KATA PENGANTAR Magang atau Praktik Kerja Lapangan dalam program magang adalah suatu bentuk proses belajar yang dilaksanakan oleh Program Studi Sistem Informasi, Fakultas Teknologi Industri, Universitas Atma Jaya Yogyakarta bersama dengan mitra magang yang telah bekerjasama. Sebagai sebuah mata kuliah, magang ini diharapkan akan melengkapi kompetensi mahasiswa berupa keterampilan praktik dan etos kerja yang sesuai dengan tuntutan dunia kerja. Dengan magang ini diharapkan juga akan tercapai link and match antara Sistem Informasi UAJY sebagai lembaga pendidikan dengan dunia usaha dan instansi pemerintah sebagai pihak-pihak yang akan menggunakan lulusan dari lembaga pendidikan tinggi. Sebagai lembaga pendidikan, Sistem Informasi UAJY tidak akan bisa memberikan kompetensi praktis yang sesuai dengan kebutuhan dunia kerja. Sehingga kepeduli",
+      "12 | Pedoman Magang Program Studi Sistem Informasi UAJY BAB III PROSEDUR PENDAFTARAN, PELAKSANAAN, DAN UJIAN MAGANG 3.1. Prosedur Pra-Magang Dalam mengikuti magang, mahasiswa dapat mengikuti prosedur pada gambar 2 dan 3 agar terdaftar mengikuti magang. Secara singkat prosedur dinyatakan sebagai berikut. 1. Mahasiswa menghubungi instansi tempat magang, 2. Mahasiswa ajukan validasi kelayakan tempat magang dan pendaftaran tempat magang, jika belum terdaftar 3. Mahasiswa mendaftar di situs bimbingan sembari mengikuti seleksi di perusahaan 4. Selanjutnya mahasiswa menghadap kaprodi untuk meminta dosen pembimbing dengan membawa proposal magang. 5. Ka. Prodi dan dosen pembimbing meninjau dan verifikasi proposal magang 6. Jika dosen pembimbing menyetujui proposal tersebut, maka mahasiswa dapat mengajukan permohonan surat pengantar dari fakultas dan daftar KRS.",
+      "11 | Pedoman Magang Program Studi Sistem Informasi UAJY *Hal yang berhubungan dengan mitra tempat pelaksanaan magang yang belum diatur dalam pedoman ini, dapat segera didiskusikan dengan Program studi untuk menghindari pembatalan/ magang tidak disetujui. 2.5. Waktu Magang Pelaksanaan Magang dianjurkan selama minimal 1 semester/ 5 bulan atau setara dengan minimal 720 jam kerja.",
+      "36 | Pedoman Magang Program Studi Sistem Informasi UAJY BAB II PELAKSANAAN MAGANG 2.1. Penjelasan Progress Book Berikan penjelasan mengenai Progress Book (buku harian) yang meliputi kapan, dimana, apa yang dikerjakan dan hasilnya secara garis besar. 2.2. Hasil Pekerjaan Secara Umum Ceritakan hasil pekerjaan selama Anda Magang secara keseluruhan. Apa yang Anda kerjakan dan hasil pekerjaan secara keseluruhan. 2.3. Bukti Hasil Pekerjaan Jabarkan bukti-bukti hasil pekerjaan selama Anda Magang. Bukti-bukti ini dapat berupa file gambar, scrip, print-screen, foto, video, dll. Bukti-bukti dapat langsung ditempelkan di bagian ini, atau jika terlalu banyak dapat dijadikan lampiran.",
+      " ke dosen pembimbing. 3. Dosen pembimbing menyetujui pengajuan ujian magang. Jika tidak disetujui, maka mahasiswa mengulang langkah 2. 4. Mahasiswa mendaftar ujian magang di situs bimbingan. 5. Mahasiswa melengkapi syarat ujian magang. 6. Dosen pembimbing menentukan jadwal ujian magang. 7. Program studi melakukan pengesahan jadwal ujian magang. 8. Tata usaha memverifikasi kelengkapan ujian magang."
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa bobot nilai pembimbing lapangan pada magang reguler?",
+    "reference": "80%",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        21
+      ]
+    ],
+    "model_response": "Bobot nilai yang diberikan kepada pembimbing lapangan pada magang reguler adalah **80%** dari total penilaian program magang reguler. [1]",
+    "sources": [
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 21,
+        "pages": [
+          21
+        ],
+        "score": 0.03333333333333333
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 18,
+        "pages": [
+          18
+        ],
+        "score": 0.03252247488101534
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 24,
+        "pages": [
+          24
+        ],
+        "score": 0.03177805800756621
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 32,
+        "pages": [
+          32
+        ],
+        "score": 0.0315136476426799
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 21,
+        "pages": [
+          21
+        ],
+        "score": 0.03149801587301587
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "score": 0.030303030303030304
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 5,
+        "pages": [
+          5
+        ],
+        "score": 0.029910714285714284
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "score": 0.029850746268656716
+      }
+    ],
+    "retrieved_context": [
+      "20 | Pedoman Magang Program Studi Sistem Informasi UAJY BAB IV PENILAIAN MAGANG 3.1. Penilaian Program Magang Reguler Berikut ini rubrik penilaian program magang reguler sesuai dengan kriteria dan deskripsi penilaiannya pada Tabel 1. Tabel 1 Rubrik Penilaian Program Magang Reguler No. Rubrik Kriteria Keterangan Bobot Total 1 Dosen Pembimbing Laporan Kelengkapan dan kesesuaian isi laporan dengan template dan jobdesk 20% Ujian Hasil pekerjaan selama magang dan prosesnya dipresentasikan secara jelas dan lengkap. 2 Pembimbing Lapangan Hard Skill Kemampuan merumuskan masalah 80% Kemampuan menganalisis masalah Penggunaan teknologi informasi Keahlian bidang sistem informasi Soft Skill Integritas Kerjasama Kepemimpinan Komunikasi Kreatifitas Rubrik penyetaraan bobot SKS program Magang reguler dijabarkan pada Tabel 2 dan Tabel 3 sebagai berikut: Tabel 2 Penyetaraan Bobot SKS Aspek Hard Skill Prog",
+      "agang, maka ujian yang dilaksanakan adalah ujian pendadaran/ TA, yang seharusnya dapat dilakukan setelah menyelesaikan laporan TA. Berikut masing-masing prosedur sesuai programmnya yang harus diikuti sebelum melaksanakan ujian magang. 3.3.1. Ujian Magang Reguler Pada program magang reguler, ujian diadakan untuk mengetahui proses dan hasil dari pelaksanaan magang reguler yang telah dilalui. Berikut prosedur pelaksanaan ujian magang reguler di bawah ini. 1. Mahasiswa mengunggah ke One Drive: − Laporan magang yang telah disusun − Draft slide presentasi magang − Scan form penilaian pembimbing lapangan − Video testimoni pembimbing lapangan − Dokumen syarat lain jika diperlukan 2. Mahasiswa mengirim link dokumen magang dan mengajukan ujian magang ke dosen pembimbing. 3. Dosen pembimbing menyetujui pengajuan ujian magang. Jika tidak disetujui, maka mahasiswa mengulang langkah 2. 4. Mahasiswa me",
+      "an. • Halaman berikutnya adalah \"BAB II PELAKSANAAN Magang\" yang terdiri dari Penjelasan Progress Book, Hasil Pekerjaan Secara Umum, dan Bukti Hasil Pekerjaan. • Halaman berikutnya adalah \"BAB III HASIL PEMBELAJARAN\" yang terdiri dari Manfaat Magang dan Penerapan Ilmu dalam Magang. • Halaman berikutnya adalah \"BAB IV KESIMPULAN\" yang berisi kesimpulan dari Magang yang telah dilakukan secara keseluruhan 4.3. Video Testimoni Pembimbing Lapangan • Panjang 3-5 menit. • Mahasiswa menjadwalkan rapat yang direkam selama 3-5 menit dengan pembimbing lapangan (Zoom/Teams/Meet). • Pembimbing lapangan memberikan umpan balik yang jujur (5 pertanyaan singkat, format dapat dilihat pada Lampiran 6). • Mahasiswa menangani perekaman dan penyimpanan video. • Bukti pembimbingan untuk memverifikasi keterlibatan pembimbing lapangan yang sebenarnya. • Refleksi singkat atas hasil kerja mahasiswa dari sudut pand",
+      "31 | Pedoman Magang Program Studi Sistem Informasi UAJY Laporan Magang Laporan ini telah diperiksa dan disetujui Pada tanggal : 22 November 2022 Oleh: Dosen Pembimbing Pembimbing Lapangan Nama dosen pembimbing Nama Pembimbing lapangan",
+      " penyetaraan bobot SKS program Magang reguler dijabarkan pada Tabel 2 dan Tabel 3 sebagai berikut: Tabel 2 Penyetaraan Bobot SKS Aspek Hard Skill Program Magang Reguler No Hard Skill SKS 1 Kemampuan merumuskan dan menganalisis masalah yang ada di tempat magang 1 2 Kemampuan menggunakan teknologi informasi di tempat magang 1 3 Kemampuan menerapkan keahlian bidang sistem informasi dalam penyelesaian masalah di tempat magang 1 TOTAL SKS 3 Tabel 3 Penyetaraan Bobot SKS Aspek Soft Skill Program Magang Reguler No Soft Skill SKS 1 Integritas 1 2 Komunikasi 1 3 Kepemimpinan 1 4 Kerjasama 1",
+      "RAN MAGANG, VIDEO TESTIMONI 20 4.1. Penulisan Proposal Magang 21 4.2. Penulisan Laporan Magang 21 4.3. Video Testimoni Pembimbing Lapangan 22 LAMPIRAN-LAMPIRAN 22 Lampiran 1. Progress Book Magang pada situs bimbingan (bimbingan.uajy.ac.id) 23 Lampiran 2. Laporan bimbingan Magang pada situs bimbingan (bimbingan.uajy.ac.id) 24 Lampiran 3. Form Penilaian Pembimbing Lapangan 25 Lampiran 4. Proposal Magang 26 Lampiran 5. Laporan Magang 28 Lampiran 6. Topik Pembicaraan Video Testimoni 37",
+      "rogram ini, permasalahan industri akan mengalir ke perguruan tinggi, kemudian secara tidak langsung bahan ajar dan pembelajaran dosen serta topik-topik riset di perguruan tinggi akan semakin relevan dengan dunia industri terkini. Pada program ini mahasiswa dapat menjalani program magang dan memiliki keterkaitan topik dengan tugas akhir. Dalam pengertian topik magang dan tugas akhir sama berarti topik berasal dari perusahaan / mitra tempat magang (Gambar 1). Sementara itu, Program magang pada skema reguler, mahasiswa boleh memiliki topik berbeda antara magang dan tugas akhir (Gambar 2). Selanjutnya, program magang di skema reguler memiliki bobot sama, yaitu 9 sks (magang 8 SKS + ujian magang 1 SKS).",
+      "2 | Pedoman Magang Program Studi Sistem Informasi UAJY DAFTAR ISI KATA PENGANTAR 1 DAFTAR ISI 2 BAB I PENDAHULUAN 2 1.1. Latar Belakang 3 1.2. Tujuan Pelaksanaan Magang 4 BAB II KETENTUAN MAGANG 5 2.1. Syarat Magang 6 2.1.1. Syarat Pendaftaran Program Magang 6 2.1.2. Syarat Pelaksanaan Program Magang 6 2.1.3. Syarat Ujian Magang 7 2.2. Lowongan Magang 7 2.3. Ruang Lingkup Tugas Magang Magang Mahasiswa 7 2.4. Tempat Magang 9 2.5. Waktu Magang 10 BAB III PROSEDUR PENDAFTARAN, PELAKSANAAN, DAN UJIAN MAGANG 10 3.1. Prosedur Pra-Magang 11 3.2. Prosedur Pelaksanaan Magang 13 3.3. Prosedur Pasca-Magang (Ujian Magang) 15 3.3.1. Ujian Magang Reguler 16 BAB IV PENILAIAN MAGANG 18 3.1. Penilaian Program Magang Reguler 19 BAB V PENULISAN PROPOSAL, LAPORAN MAGANG, VIDEO TESTIMONI 20 4.1. Penulisan Proposal Magang 21 4.2. Penulisan Laporan Magang 21 4.3. Video Testimoni Pembimbing Lapangan 22 LAMPIRAN"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa durasi video testimoni pembimbing lapangan?",
+    "reference": "3-5 menit",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        24
+      ]
+    ],
+    "model_response": "Durasi video testimoni pembimbing lapangan adalah 3–5 menit. [1]",
+    "sources": [
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 24,
+        "pages": [
+          24
+        ],
+        "score": 0.03306010928961749
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "score": 0.03306010928961749
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 18,
+        "pages": [
+          18
+        ],
+        "score": 0.031754032258064516
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "score": 0.031746031746031744
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 24,
+        "pages": [
+          24
+        ],
+        "score": 0.03128054740957967
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 39,
+        "pages": [
+          39
+        ],
+        "score": 0.031009615384615385
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 28,
+        "pages": [
+          28
+        ],
+        "score": 0.029850746268656716
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 32,
+        "pages": [
+          32
+        ],
+        "score": 0.02967032967032967
+      }
+    ],
+    "retrieved_context": [
+      "an. • Halaman berikutnya adalah \"BAB II PELAKSANAAN Magang\" yang terdiri dari Penjelasan Progress Book, Hasil Pekerjaan Secara Umum, dan Bukti Hasil Pekerjaan. • Halaman berikutnya adalah \"BAB III HASIL PEMBELAJARAN\" yang terdiri dari Manfaat Magang dan Penerapan Ilmu dalam Magang. • Halaman berikutnya adalah \"BAB IV KESIMPULAN\" yang berisi kesimpulan dari Magang yang telah dilakukan secara keseluruhan 4.3. Video Testimoni Pembimbing Lapangan • Panjang 3-5 menit. • Mahasiswa menjadwalkan rapat yang direkam selama 3-5 menit dengan pembimbing lapangan (Zoom/Teams/Meet). • Pembimbing lapangan memberikan umpan balik yang jujur (5 pertanyaan singkat, format dapat dilihat pada Lampiran 6). • Mahasiswa menangani perekaman dan penyimpanan video. • Bukti pembimbingan untuk memverifikasi keterlibatan pembimbing lapangan yang sebenarnya. • Refleksi singkat atas hasil kerja mahasiswa dari sudut pand",
+      "RAN MAGANG, VIDEO TESTIMONI 20 4.1. Penulisan Proposal Magang 21 4.2. Penulisan Laporan Magang 21 4.3. Video Testimoni Pembimbing Lapangan 22 LAMPIRAN-LAMPIRAN 22 Lampiran 1. Progress Book Magang pada situs bimbingan (bimbingan.uajy.ac.id) 23 Lampiran 2. Laporan bimbingan Magang pada situs bimbingan (bimbingan.uajy.ac.id) 24 Lampiran 3. Form Penilaian Pembimbing Lapangan 25 Lampiran 4. Proposal Magang 26 Lampiran 5. Laporan Magang 28 Lampiran 6. Topik Pembicaraan Video Testimoni 37",
+      "agang, maka ujian yang dilaksanakan adalah ujian pendadaran/ TA, yang seharusnya dapat dilakukan setelah menyelesaikan laporan TA. Berikut masing-masing prosedur sesuai programmnya yang harus diikuti sebelum melaksanakan ujian magang. 3.3.1. Ujian Magang Reguler Pada program magang reguler, ujian diadakan untuk mengetahui proses dan hasil dari pelaksanaan magang reguler yang telah dilalui. Berikut prosedur pelaksanaan ujian magang reguler di bawah ini. 1. Mahasiswa mengunggah ke One Drive: − Laporan magang yang telah disusun − Draft slide presentasi magang − Scan form penilaian pembimbing lapangan − Video testimoni pembimbing lapangan − Dokumen syarat lain jika diperlukan 2. Mahasiswa mengirim link dokumen magang dan mengajukan ujian magang ke dosen pembimbing. 3. Dosen pembimbing menyetujui pengajuan ujian magang. Jika tidak disetujui, maka mahasiswa mengulang langkah 2. 4. Mahasiswa me",
+      "2 | Pedoman Magang Program Studi Sistem Informasi UAJY DAFTAR ISI KATA PENGANTAR 1 DAFTAR ISI 2 BAB I PENDAHULUAN 2 1.1. Latar Belakang 3 1.2. Tujuan Pelaksanaan Magang 4 BAB II KETENTUAN MAGANG 5 2.1. Syarat Magang 6 2.1.1. Syarat Pendaftaran Program Magang 6 2.1.2. Syarat Pelaksanaan Program Magang 6 2.1.3. Syarat Ujian Magang 7 2.2. Lowongan Magang 7 2.3. Ruang Lingkup Tugas Magang Magang Mahasiswa 7 2.4. Tempat Magang 9 2.5. Waktu Magang 10 BAB III PROSEDUR PENDAFTARAN, PELAKSANAAN, DAN UJIAN MAGANG 10 3.1. Prosedur Pra-Magang 11 3.2. Prosedur Pelaksanaan Magang 13 3.3. Prosedur Pasca-Magang (Ujian Magang) 15 3.3.1. Ujian Magang Reguler 16 BAB IV PENILAIAN MAGANG 18 3.1. Penilaian Program Magang Reguler 19 BAB V PENULISAN PROPOSAL, LAPORAN MAGANG, VIDEO TESTIMONI 20 4.1. Penulisan Proposal Magang 21 4.2. Penulisan Laporan Magang 21 4.3. Video Testimoni Pembimbing Lapangan 22 LAMPIRAN",
+      "Bukti pembimbingan untuk memverifikasi keterlibatan pembimbing lapangan yang sebenarnya. • Refleksi singkat atas hasil kerja mahasiswa dari sudut pandang pembimbing lapangan. • Dapat menjadi alternatif praktis untuk sistem penilaian yang lebih kompleks.",
+      "38 | Pedoman Magang Program Studi Sistem Informasi UAJY BAB IV KESIMPULAN Tuliskan kesimpulan dari Magang yang telah Anda lakukan secara keseluruhan. Lampiran 6. Topik Pembicaraan Video Testimoni Pembimbing Lapangan diminta: 1. Memperkenalkan diri dan memperkenalkan mahasiswa. 2. Menyebutkan nama mahasiswa dan apa yang telah dikerjakan. 3. Menyebutkan satu hal yang telah dilakukan dengan baik. 4. Memberikan satu saran untuk perbaikan. 5. Memberikan dorongan dan penutup. Contoh: \"Saya Alex Doe, peneliti UX di InnovateCo di sini saya selaku mentor Maya Purwanti mahasiswa magang dari UAJY. Maya mendesain ulang alur pembayaran untuk mitra kami karena sudah terlalu usang, dan belum ada bagian yang mengakomodasi QR. Dia sangat baik dalam wawancara pengguna, sehingga kami tidak perlu melakukan banyak konfirmasi ulang. Di lain waktu, pengujian prototipe dapat dijadwalkan dengan lebih baik, mungk",
+      "27 | Pedoman Magang Program Studi Sistem Informasi UAJY Lampiran 3. Form Penilaian Pembimbing Lapangan",
+      "31 | Pedoman Magang Program Studi Sistem Informasi UAJY Laporan Magang Laporan ini telah diperiksa dan disetujui Pada tanggal : 22 November 2022 Oleh: Dosen Pembimbing Pembimbing Lapangan Nama dosen pembimbing Nama Pembimbing lapangan"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa IPK minimal untuk mengambil Tugas Akhir?",
+    "reference": "2,25",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        5
+      ]
+    ],
+    "model_response": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "sources": [
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 190,
+        "pages": [
+          190,
+          191
+        ],
+        "score": 0.03279569892473118
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 245,
+        "pages": [
+          245
+        ],
+        "score": 0.03279569892473118
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 244,
+        "pages": [
+          244
+        ],
+        "score": 0.03278688524590164
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 5,
+        "pages": [
+          5
+        ],
+        "score": 0.03149801587301587
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 162,
+        "pages": [
+          162,
+          163
+        ],
+        "score": 0.029418126757516764
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 190,
+        "pages": [
+          190,
+          191
+        ],
+        "score": 0.029273504273504274
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 164,
+        "pages": [
+          164
+        ],
+        "score": 0.029236022193768675
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 165,
+        "pages": [
+          165
+        ],
+        "score": 0.02854251012145749
+      }
+    ],
+    "retrieved_context": [
+      "ster berikutnya. Proposal tersebut akan diujikan melalui kegiatan Seminar Proposal Tugas Akhir, dan proposal yang lulus dapat digunakan sebagai prasyarat pengambilan mata kuliah IF2532806 Tugas Akhir. Tugas Akhir 1. Mahasiswa diperkenankan mengambil mata kuliah IF2532806 Tugas Akhir dengan persyaratan: a. IPK minimal 2,27. b. Pernah menempuh minimal 138 SKS . c. Lulus minimal 135 SKS. d. Jumlah nilai D maksimal 25% dari seluruh mata kuliah yang telah diambil. e. Lulus mata kuliah IF2530702 Penulisan Proposal Tugas Akhir. 2. Pengambilan Tugas Akhir boleh bersamaan dengan maksimal 1 mata kuliah mengulang. 3. Penjelasan teknis pelaksanaan Tugas Akhir dapat dilihat di Buku Pedoman Tugas Akhir. Mahasiswa dapat melaksanakan ujian pendadaran jika telah menyelesaikan Tugas Akhir dan lulus mata kuliah Pancasila, Kewarganegaraan, Pendidikan Agama, dan Bahasa Indonesia (mata kuliah MPK), serta Kuli",
+      "Fakultas Teknologi Industri 227 • IPK minimal 2,00. • Semua mata kuliah Semester 7 WAJIB diambil secara bersamaan. • Memiliki tempat magang/industri mitra yang disetujui oleh Program Studi. • Magang ditempuh selama satu semester penuh (±5 bulan) di industri/mitra. 8.3 Tugas Akhir Mahasiswa diperkenankan mengambil Pra-Tugas Akhir dan Tugas Akhir secara bersamaan jika telah memenuhi persyaratan berikut: • Telah lulus minimal 138 SKS. • Masih berstatus mahasiswa aktif Program Studi Sistem Informasi UAJY. • Tidak memiliki nilai E pada mata kuliah apapun. • Persentase nilai D maksimal 25% dari total SKS yang telah ditempuh. • Seluruh Mata Kuliah Wajib Universitas (MKUN) telah lulus dengan nilai minimal C. • IPK minimal 2,27. 8.4 Multi-Jalur Tugas Akhir Mahasiswa dapat memilih salah satu dari empat jalur luaran Tugas Akhir sesuai dengan minat dan rencana karir profesionalnya: Jalur Tugas Akhir",
+      "226 Buku Pedoman UAJY • IPK minimal 2,00. • Semua mata kuliah Semester 7 WAJIB diambil secara bersamaan. • Memiliki tempat magang/industri mitra yang disetujui oleh Program Studi. • Magang ditempuh selama satu semester penuh (±5 bulan) di industri/mitra. 8.3 Tugas Akhir Mahasiswa diperkenankan mengambil Pra-Tugas Akhir dan Tugas Akhir secara bersamaan jika telah memenuhi persyaratan berikut: • Telah lulus minimal 138 SKS. • Masih berstatus mahasiswa aktif Program Studi Sistem Informasi UAJY. • Tidak memiliki nilai E pada mata kuliah apapun. • Persentase nilai D maksimal 25% dari total SKS yang telah ditempuh. • Seluruh Mata Kuliah Wajib Universitas (MKUN) telah lulus dengan nilai minimal C. • IPK minimal 2,27. 8.4 Multi-Jalur Tugas Akhir Mahasiswa dapat memilih salah satu dari empat jalur luaran Tugas Akhir sesuai dengan minat dan rencana karir profesionalnya: Jalur Tugas Akhir Deskripsi",
+      "5 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a BAB 2 KETENTUAN UMUM 2.1. PERSYARATAN PENGAMBILAN TUGAS AKHIR Mahasiswa Sistem Informasi UAJY diperbolehkan melaksanakan Tugas Akhir, apabila yang bersangkutan telah memenuhi persyaratan: 1. IPK minimal 2,25. 2. Lulus semua matakuliah (tidak ada nilai “E”). 3. Jumlah nilai “D” maksimal 24 SKS. 4. Jika mahasiswa mengambil skema MBKM (Merdeka Belajar Kampus Merdeka) maka TA bisa diambil bersamaan dengan Magang. 5. Jika mahasiswa mengambil skema reguler, maka TA bisa diambil bersamaan dengan maksimal 2 matakuliah mengulang. 6. Memastikan poin SPAMA terpenuhi (minimal 65 SA: keatmajayaan 25 SA, penalaran minimal 12 SA, minat bakat minimal 8 SA, pengabdian pada masyarakat minimal 6 SA, organisasi dan kepemimpinan minimal 14 SA). 7. Menyelesaikan admin",
+      "an Industri 2 STIN47602 Perancangan Sistem Terintegrasi 2 2 Lulus Perancangan Sistem Terintegrasi 1 (STIN38502) minimal D STIN48603 Pengendalian Kualitas 3 STIN49602 Sistem Rantai Pasok 2 STINXX602 Mata Kuliah Pilihan A 2 STIN50602 English for Specific Purpose 2 STIN51602 Kewirausahaan 2 MKUN02002 Pancasila 2 7 STIN52703 Simulasi Industri 3 18 Lulus Pemodelan Sistem (STIN44602) minimal D STIN53702 Berpikir Kritis dan Proposal Tugas Akhir 2 Lulus minimal 108 SKS STIN54703 Kerja Praktik 3 Lulus minimal 90 SKS STIN55702 Pembelajaran Profesional 2 2 STIN56702 Pembelajaran Profesional 3 2 STINXX702 Mata Kuliah Pilihan B 2 MKUN03002 Pendidikan Kewarganegaraan 2 MKUN07002 Kuliah Kerja Nyata 2 Lulus minimal 90 SKS 8 STIN57801 Seminar Tugas Akhir 1 6 Lulus Berpikir Kritis dan Proposal Tugas Akhir (STIN53702) minimal B-",
+      "emen Tim dalam Profesi TI • IF2576603 Pemecahan Masalah dan Berpikir Kritis dalam Pengembangan Solusi TI • IF2577603 Pengembangan Diri dan Adaptasi Profesional • IF2572603 Kapita Selekta bersamaan dengan pelaksanaan Magang. 3. Penjelasan teknis pelaksanaan kegiatan magang dapat dilihat di Buku Pedoman Kegiatan Magang. Penulisan Proposal Tugas Akhir 1. Mahasiswa diperkenankan mengambil mata kuliah IF2530703 Penulisan Proposal Tugas Akhir setelah menempuh 110 SKS. 2. Penjelasan teknis pelaksanaan Penulisan Proposal Tugas Akhir dapat dilihat di Buku Pedoman Penulisan Proposal Tugas Akhir. 3. Hasil akhir dari mata kuliah IF2530702 Penulisan Proposal Tugas Akhir adalah sebuah proposal penelitian yang siap dikerjakan menjadi tugas akhir pada semester berikutnya. Proposal tersebut akan diujikan melalui kegiatan Seminar Proposal Tugas Akhir, dan proposal yang lulus dapat digunakan sebagai prasya",
+      "146 Buku Pedoman UAJY Sem. Kode MK. Nama Mata Kuliah SKS Total Prasyarat STIN58805 Tugas Akhir 5 IPK minimal 2,26 - Jumlah nilai D maksimal 25% dari seluruh mata kuliah yang telah diambil. - Nilai Pancasila, Agama, Pendidikan Kewarganegaraan, Bahasa Indonesia minimal C (*) Prasyarat diatur tersendiri (**) Syarat Kerja Praktik/ Magang: a. Telah menempuh minimal 90 SKS b. Telah mengikuti seminar (ujian) Kerja Praktik minimal 2 kali dalam waktu yang berbeda untuk 2 perusahaan yang berbeda c. Telah mengikuti sosialisasi Kerja Praktik yang diselenggarakan PSTI UAJY d. Pelaksanaan Kerja Praktik paling cepat setelah Ujian Akhir Semester kelima sejak pertama kali mahasiswa terdaftar Mata kuliah semester gasal akan ditawarkan pada semester gasal, dan mata kuliah semester genap akan ditawarkan pada semester genap. Pada beberapa mata kuliah, atas beberapa pertimbangan diputuskan untuk dibuka pada s",
+      "Fakultas Teknologi Industri 147 Sem. Kode MK. Nama Mata Kuliah SKS Total Prasyarat STIN58805 Tugas Akhir 5 IPK minimal 2,26 - Jumlah nilai D maksimal 25% dari seluruh mata kuliah yang telah diambil. - Nilai Pancasila, Agama, Pendidikan Kewarganegaraan, Bahasa Indonesia minimal C (*) Prasyarat diatur tersendiri (**) Syarat Kerja Praktik/ Magang: a. Telah menempuh minimal 90 SKS b. Telah mengikuti seminar (ujian) Kerja Praktik minimal 2 kali dalam waktu yang berbeda untuk 2 perusahaan yang berbeda c. Telah mengikuti sosialisasi Kerja Praktik yang diselenggarakan PSTI UAJY d. Pelaksanaan Kerja Praktik paling cepat setelah Ujian Akhir Semester kelima sejak pertama kali mahasiswa terdaftar Mata kuliah semester gasal akan ditawarkan pada semester gasal, dan mata kuliah semester genap akan ditawarkan pada semester genap. Pada beberapa mata kuliah, atas beberapa pertimbangan diputuskan untuk dib"
+    ],
+    "correctness": 1,
+    "grounding": 0
+  },
+  {
+    "question": "Berapa batas kemiripan naskah skripsi untuk pendadaran?",
+    "reference": "Maksimal 25%",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        10
+      ]
+    ],
+    "model_response": "Batas kemiripan naskah skripsi untuk pendadaran maksimal 25% [1].",
+    "sources": [
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "score": 0.03279569892473118
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "score": 0.03252247488101534
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "score": 0.031024531024531024
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 11,
+        "pages": [
+          11
+        ],
+        "score": 0.030679156908665108
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 17,
+        "pages": [
+          17
+        ],
+        "score": 0.03018018018018018
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 11,
+        "pages": [
+          11
+        ],
+        "score": 0.029709507042253523
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 6,
+        "pages": [
+          6
+        ],
+        "score": 0.028373015873015873
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 233,
+        "pages": [
+          233
+        ],
+        "score": 0.027579737335834898
+      }
+    ],
+    "retrieved_context": [
+      "10 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a 2.5.2. PENDAFTARAN UJIAN PENDADARAN 1. Mahasiswa dapat mengikuti ujian pendadaran jika nilai kemiripan naskah skripsi maksimal 25% dibuktikan dengan hasil pengujian plagiarisme. 2. Mahasiswa melakukan pendaftaran ujian pendadaran dengan mengisi formulir pendaftaran dan mengumpulkan persyaratan yang dibutuhkan serta laporan tugas akhir yang sudah disetujui dosen pembimbing melalui situs http://bimbingan.uajy.ac.id. 3. Mahasiswa menyiapkan dan mengunggah scan berkas-berkas sebagai berikut: • Kartu tanda mahasiswa (KTM) • Kartu rencana studi (KRS) • Ijazah SLTA • Akte kelahiran • Pas foto berwarna dengan latar belakang merah/biru dan pas foto hitam putih (menggunakan jas dan dasi) dengan ukuran maksimal 1 MB • Bukti riwayat pembayaran SPP tetap dan",
+      "gan latar belakang merah/biru dan pas foto hitam putih (menggunakan jas dan dasi) dengan ukuran maksimal 1 MB • Bukti riwayat pembayaran SPP tetap dan variabel • Transkrip SPAMA ke onedrive masing-masing mahasiswa lalu mengunggah link onedrive ke situs http://bimbingan.uajy.ac.id. 4. Dosen pembimbing akan menentukan jadwal pendadaran jika mahasiswa sudah memenuhi syarat. 5. Untuk ujian pendadaran, Prodi menugaskan dua orang dosen penguji. 2.5.3. UJIAN PENDADARAN Sebagai sebuah karya ilmiah, skripsi yang disusun oleh seorang mahasiswa harus dipertanggungjawabkan di hadapan sidang ujian skripsi. Dalam ujian tersebut, mahasiswa diharuskan mempertanggungjawabkan karya ilmiahnya di hadapan tim penguji. Tim penguji terdiri dari: • Tiga orang penguji utama (dosen pembimbing 1 dan dua dosen lain). • Sekretaris penguji (dosen pembimbing 2).",
+      "3 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a DAFTAR ISI KATA PENGANTAR 2 DAFTAR ISI 3 BAB 1. PENDAHULUAN 4 1.1. DEFINISI SKRIPSI 4 1.2. TUJUAN 4 BAB 2. KETENTUAN UMUM 5 2.1. PERSYARATAN PENGAMBILAN TUGAS AKHIR 5 2.2. PEMBIMBINGAN SKRIPSI 5 2.3. TOPIK SKRIPSI 6 2.4. KETENTUAN-KETENTUAN LAIN 7 2.5. PROSEDUR PELAKSANAAN TUGAS AKHIR 7 2.5.1. PENDAFTARAN DAN PENGERJAAN TUGAS AKHIR 7 2.5.2. PENDAFTARAN UJIAN PENDADARAN 10 2.5.3. UJIAN PENDADARAN 10 BAB 3. FORMAT PENULISAN LAPORAN 12 3.1. SISTEMATIKA 12 3.2. TEKNIK PENULISAN 21 3.2.1. Penomoran Bab dan Subbab 21 3.2.2. Penomoran Halaman 21 3.2.3. Judul dan Nomor Gambar / Grafik / Tabel 22 3.2.4. Penulisan Daftar Pustaka 22 3.3. FORMAT PENULISAN NASKAH 26",
+      "11 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a Berikut ketentuan ujian pendadaran: 1. Mahasiswa melaksanakan ujian pendadaran sesuai dengan jadwal yang telah ditentukan oleh Prodi. 2. Mahasiswa yang dinyatakan lulus, apabila terdapat instruksi untuk melakukan revisi naskah dari sidang, diberikan kesempatan untuk menyelesaikan maksimal dua minggu setelah tanggal sidang pendadaran. 3. Hasil revisi ditunjukkan terlebih dahulu kepada tim dosen penguji, dan jika sudah dianggap memenuhi syarat, selanjutnya lembar pengesahan ditandatangani dosen penguji dan dosen pembimbing. 4. Hasil revisi yang sudah disetujui digunakan sebagai salah satu syarat pendaftaran yudisium. 5. Bagi mahasiswa yang tidak lulus ujian pendadaran mendapatkan dua alternatif yang akan diputuskan oleh dewan penguji yaitu: • Mela",
+      "aiknya jangan menuliskan judul papernya, cukup referensi saja. Misalnya cukup dinuliskan: “Adi et al. [2] melakukan penelitian tentang …”, jangan menuliskan: “Adi et al. [2] melakukan penelitian dengan judul “Analisis Kepuasan Pengguna dengan Metode End-User Computing Satisfaction””. • Aturan penulisan nama penulis pada seluruh naskah skripsi hanya dituliskan nama belakang penulis saja, bukan nama lengkap. Contoh: nama penulis: Prima Adi, yang dituliskan dalam narasi: “Adi [2] melakukan …”. Jika penulis ada 2 gunakan kedua nama belakang penulis, misalnya: Adi & Suprapto [2]. Jika penulis lebih dari 2 gunakan “dkk.”, misalnya: Adi dkk. [2]. • Bagian tabel pembanding berisi perbandingan antara paper-paper rujukan dengan usulan judul yang akan diangkat. Tujuan pembuatan tabel: ✓ Meyakinkan pembaca bahwa judul yang anda angkat belum pernah ada yang mengerjakan. ✓ Melihat perbedaan/kebaruan a",
+      "aftaran yudisium. 5. Bagi mahasiswa yang tidak lulus ujian pendadaran mendapatkan dua alternatif yang akan diputuskan oleh dewan penguji yaitu: • Melakukan ujian pendadaran ulang • Dinyatakan tidak lulus dan harus mengulang skripsi dari awal",
+      "6 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a 5. Mahasiswa yang mengambil TA bersamaan dengan Magang dan berlokasi di luar kota diperkenankan untuk tidak melakukan residensi, namun dengan syarat tetap memberikan laporan kemajuan setiap minggunya kepada dosen pembimbing 1 dan 2 seperti halnya mahasiswa yang melakukan residensi. 6. Topik skripsi dapat diperpanjang maksimal selama satu semester. 7. Perpanjangan topik skripsi di semester berikutnya harus mendapatkan persetujuan dari semua dosen pembimbing serta Ketua Program Studi. Penunjukan Pembimbing berlaku maksimum selama 1 (satu) semester, terhitung sejak awal semester. 2.3. TOPIK SKRIPSI Dalam penyusunan skripsi, mahasiswa program studi Sistem Informasi dapat menentukan sendiri topik skripsi, sesuai dengan minat dan ketertarikan mahasiswa",
+      "r sesuai jalur yang telah dipilih (skripsi, prototipe, proyek terapan, atau publikasi) untuk melatih kompetensi evaluasi kelayakan rencana secara mahir dan pengelolaan risiko pelaksanaan yang bertanggung jawab. Kode MK PSSI45804 Nama MK Tugas Akhir Bobot SKS 8 SKS Prasyarat Diambil bersama PSSI44802 CPL Terkait CPL 1, CPL 2, CPL 3, CPL 4, CPL 5, CPL 6 Deskripsi Menyelesaikan Tugas Akhir sesuai jalur yang dipilih, yaitu skripsi, prototipe, proyek terapan, atau publikasi ilmiah, untuk melatih kompetensi mempertahankan hasil karya secara mahir dan konsisten dalam sidang pendadaran. B. MATA KULIAH PILIHAN (SEMESTER 6) Kelompok 1 — Analitik, Pengembangan Sistem & Bisnis Digital: Kode MK PSSI04603 Nama MK Intelijen Bisnis Tingkat Lanjut Bobot SKS 3 SKS Prasyarat - CPL Terkait CPL 1, CPL 2, CPL 4 Deskripsi Mempelajari analitika data untuk melatih kompetensi memvalidasi laporan visual (*Dashboar"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa lama waktu revisi setelah sidang pendadaran?",
+    "reference": "Maksimal dua minggu",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        11
+      ]
+    ],
+    "model_response": "Waktu revisi setelah sidang pendadaran maksimal dua minggu sejak tanggal sidang pendadaran. [1]",
+    "sources": [
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 11,
+        "pages": [
+          11
+        ],
+        "score": 0.03333333333333333
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "score": 0.032018442622950824
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 11,
+        "pages": [
+          11
+        ],
+        "score": 0.03055037313432836
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 60,
+        "pages": [
+          60,
+          61
+        ],
+        "score": 0.03028233151183971
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 64,
+        "pages": [
+          64,
+          65
+        ],
+        "score": 0.02946912242686891
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 10,
+        "pages": [
+          10
+        ],
+        "score": 0.027984344422700584
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "score": 0.027443609022556388
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 18,
+        "pages": [
+          18
+        ],
+        "score": 0.026200135226504394
+      }
+    ],
+    "retrieved_context": [
+      "11 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a Berikut ketentuan ujian pendadaran: 1. Mahasiswa melaksanakan ujian pendadaran sesuai dengan jadwal yang telah ditentukan oleh Prodi. 2. Mahasiswa yang dinyatakan lulus, apabila terdapat instruksi untuk melakukan revisi naskah dari sidang, diberikan kesempatan untuk menyelesaikan maksimal dua minggu setelah tanggal sidang pendadaran. 3. Hasil revisi ditunjukkan terlebih dahulu kepada tim dosen penguji, dan jika sudah dianggap memenuhi syarat, selanjutnya lembar pengesahan ditandatangani dosen penguji dan dosen pembimbing. 4. Hasil revisi yang sudah disetujui digunakan sebagai salah satu syarat pendaftaran yudisium. 5. Bagi mahasiswa yang tidak lulus ujian pendadaran mendapatkan dua alternatif yang akan diputuskan oleh dewan penguji yaitu: • Mela",
+      "gan latar belakang merah/biru dan pas foto hitam putih (menggunakan jas dan dasi) dengan ukuran maksimal 1 MB • Bukti riwayat pembayaran SPP tetap dan variabel • Transkrip SPAMA ke onedrive masing-masing mahasiswa lalu mengunggah link onedrive ke situs http://bimbingan.uajy.ac.id. 4. Dosen pembimbing akan menentukan jadwal pendadaran jika mahasiswa sudah memenuhi syarat. 5. Untuk ujian pendadaran, Prodi menugaskan dua orang dosen penguji. 2.5.3. UJIAN PENDADARAN Sebagai sebuah karya ilmiah, skripsi yang disusun oleh seorang mahasiswa harus dipertanggungjawabkan di hadapan sidang ujian skripsi. Dalam ujian tersebut, mahasiswa diharuskan mempertanggungjawabkan karya ilmiahnya di hadapan tim penguji. Tim penguji terdiri dari: • Tiga orang penguji utama (dosen pembimbing 1 dan dua dosen lain). • Sekretaris penguji (dosen pembimbing 2).",
+      "aftaran yudisium. 5. Bagi mahasiswa yang tidak lulus ujian pendadaran mendapatkan dua alternatif yang akan diputuskan oleh dewan penguji yaitu: • Melakukan ujian pendadaran ulang • Dinyatakan tidak lulus dan harus mengulang skripsi dari awal",
+      "pada Tim Integritas Akademik Fakultas melalui Ketua SAF atau kepada Tim Intergritas Akademik Universitas melalui Ketua SAU; b. Oleh Dosen dan Tenaga Kependidikan kepada Tim Integritas Akademik Universitas melalui Ketua SAU; c. Oleh Rektorat kepada Tim Integritas Akademik Luar Biasa melalui Ketua Yayasan; 3. Tim Integritas Akademik wajib memberikan jawaban tertulis atas keberatan yang diajukan paling lama 14 (empat belas) hari kalender sejak tanggal diterimanya keberatan; 4. Dalam hal diperlukan pemeriksaan lebih lanjut, Tim Integritas Akademik dapat meminta klarifikasi dan/atau keterangan tambahan dari pihak terkait; 5. Penyelesaian dan penetapan keputusan atas keberatan dilakukan paling lama 60 (enam puluh) hari kalender sejak tanggal diterbitkannya jawaban atas keberatan; 6. Keputusan atas keberatan bersifat final dan mengikat. e. Perlindungan Pelapor 1. Pelapor yang menyampaikan dugaa",
+      "dan XI; dimaksudkan untuk mengingatkan dan mendorong serta memberi motivasi bagi mahasiswa agar tidak melebihi 2 (dua) kali Masa Tempuh Kurikulum sehingga terhindar dari risiko pemutusan hak studi karena masa studi melebihi 2 (dua) kali Masa Tempuh Kurikulum, terutama mahasiswa yang memiliki prestasi akademik yang rendah. c. Evaluasi yang bersifat definitif dilakukan setelah berakhirnya masa studi 2 (dua) kali Masa Tempuh Kurikulum; dimaksudkan untuk menentukan mahasiswa yang akan mengalami pemutusan hak studi setelah masa studi melebihi 2 (dua) kali Masa Tempuh Kurikulum. d. Fakultas akan memberikan informasi kepada mahasiswa dan orang tua mahasiswa mengenai hasil evaluasi preventif. e. Mahasiswa yang tidak dapat menyelesaikan studinya dalam tujuh tahun masa studi akan diberi Surat Pemutusan Hak Studi oleh Rektor. 8. Batas Waktu Studi Mahasiswa Program Magister Memperhatikan Peraturan M",
+      "10 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a 2.5.2. PENDAFTARAN UJIAN PENDADARAN 1. Mahasiswa dapat mengikuti ujian pendadaran jika nilai kemiripan naskah skripsi maksimal 25% dibuktikan dengan hasil pengujian plagiarisme. 2. Mahasiswa melakukan pendaftaran ujian pendadaran dengan mengisi formulir pendaftaran dan mengumpulkan persyaratan yang dibutuhkan serta laporan tugas akhir yang sudah disetujui dosen pembimbing melalui situs http://bimbingan.uajy.ac.id. 3. Mahasiswa menyiapkan dan mengunggah scan berkas-berkas sebagai berikut: • Kartu tanda mahasiswa (KTM) • Kartu rencana studi (KRS) • Ijazah SLTA • Akte kelahiran • Pas foto berwarna dengan latar belakang merah/biru dan pas foto hitam putih (menggunakan jas dan dasi) dengan ukuran maksimal 1 MB • Bukti riwayat pembayaran SPP tetap dan",
+      "3 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a DAFTAR ISI KATA PENGANTAR 2 DAFTAR ISI 3 BAB 1. PENDAHULUAN 4 1.1. DEFINISI SKRIPSI 4 1.2. TUJUAN 4 BAB 2. KETENTUAN UMUM 5 2.1. PERSYARATAN PENGAMBILAN TUGAS AKHIR 5 2.2. PEMBIMBINGAN SKRIPSI 5 2.3. TOPIK SKRIPSI 6 2.4. KETENTUAN-KETENTUAN LAIN 7 2.5. PROSEDUR PELAKSANAAN TUGAS AKHIR 7 2.5.1. PENDAFTARAN DAN PENGERJAAN TUGAS AKHIR 7 2.5.2. PENDAFTARAN UJIAN PENDADARAN 10 2.5.3. UJIAN PENDADARAN 10 BAB 3. FORMAT PENULISAN LAPORAN 12 3.1. SISTEMATIKA 12 3.2. TEKNIK PENULISAN 21 3.2.1. Penomoran Bab dan Subbab 21 3.2.2. Penomoran Halaman 21 3.2.3. Judul dan Nomor Gambar / Grafik / Tabel 22 3.2.4. Penulisan Daftar Pustaka 22 3.3. FORMAT PENULISAN NASKAH 26",
+      "agang, maka ujian yang dilaksanakan adalah ujian pendadaran/ TA, yang seharusnya dapat dilakukan setelah menyelesaikan laporan TA. Berikut masing-masing prosedur sesuai programmnya yang harus diikuti sebelum melaksanakan ujian magang. 3.3.1. Ujian Magang Reguler Pada program magang reguler, ujian diadakan untuk mengetahui proses dan hasil dari pelaksanaan magang reguler yang telah dilalui. Berikut prosedur pelaksanaan ujian magang reguler di bawah ini. 1. Mahasiswa mengunggah ke One Drive: − Laporan magang yang telah disusun − Draft slide presentasi magang − Scan form penilaian pembimbing lapangan − Video testimoni pembimbing lapangan − Dokumen syarat lain jika diperlukan 2. Mahasiswa mengirim link dokumen magang dan mengajukan ujian magang ke dosen pembimbing. 3. Dosen pembimbing menyetujui pengajuan ujian magang. Jika tidak disetujui, maka mahasiswa mengulang langkah 2. 4. Mahasiswa me"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa jumlah kata maksimum abstrak skripsi?",
+    "reference": "200 kata",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        12
+      ]
+    ],
+    "model_response": "Jumlah kata maksimum abstrak skripsi adalah 200 kata. [1]",
+    "sources": [
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 12,
+        "pages": [
+          12
+        ],
+        "score": 0.03333333333333333
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 6,
+        "pages": [
+          6
+        ],
+        "score": 0.031754032258064516
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 2,
+        "pages": [
+          2
+        ],
+        "score": 0.031024531024531024
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 5,
+        "pages": [
+          5
+        ],
+        "score": 0.029386529386529386
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "score": 0.02821939586645469
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 2,
+        "pages": [
+          2
+        ],
+        "score": 0.02819138376017471
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 26,
+        "pages": [
+          26
+        ],
+        "score": 0.02788769549651404
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "score": 0.026856524873828405
+      }
+    ],
+    "retrieved_context": [
+      "12 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a BAB 3 FORMAT PENULISAN LAPORAN 3.1. SISTEMATIKA DAN ISI LAPORAN Secara umum, laporan Tugas Akhir terdiri atas tiga bagian besar dengan sistematika sebagai berikut: 1. Bagian ‘AWAL’ terdiri dari: a) Judul Tugas Akhir b) Halaman Pengesahan c) Kata Pengantar d) Abstrak dalam bahasa Indonesia Jumlah kata maksimum adalah 200 kata. Kata kunci maksimal lima kata yang dipisahkan dengan semicolon (;). Abstrak menjelaskan secara singkat isi dari skripsi yang terdiri dari permasalahan, tujuan/hipotesis penelitian, metodologi, dan hasil penelitian. e) Abstrak dalam bahasa Inggris f) Daftar Isi g) Daftar Gambar h) Daftar Tabel 2. Bagian ‘POKOK/INTI’ terdiri dari: Bab 1. Pendahuluan Pendahuluan berisi hal-hal yang mendorong atau melatarbelakangi dilakukannya ",
+      "6 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a 5. Mahasiswa yang mengambil TA bersamaan dengan Magang dan berlokasi di luar kota diperkenankan untuk tidak melakukan residensi, namun dengan syarat tetap memberikan laporan kemajuan setiap minggunya kepada dosen pembimbing 1 dan 2 seperti halnya mahasiswa yang melakukan residensi. 6. Topik skripsi dapat diperpanjang maksimal selama satu semester. 7. Perpanjangan topik skripsi di semester berikutnya harus mendapatkan persetujuan dari semua dosen pembimbing serta Ketua Program Studi. Penunjukan Pembimbing berlaku maksimum selama 1 (satu) semester, terhitung sejak awal semester. 2.3. TOPIK SKRIPSI Dalam penyusunan skripsi, mahasiswa program studi Sistem Informasi dapat menentukan sendiri topik skripsi, sesuai dengan minat dan ketertarikan mahasiswa",
+      "2 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a KATA PENGANTAR Setiap lulusan Program Studi Sistem Informasi (Prodi SI), Universitas Atma Jaya Yogyakarta (UAJY) dituntut untuk dapat membuat suatu karya yang kemudian dituliskan dalam bentuk karya ilmiah/ skripsi sebagai bagian dari Tugas Akhir (TA). Karya ilmiah /skripsi mahasiswa adalah bentuk dokumentasi pencapaian mahasiswa dalam tugas belajarnya. Buku pedoman penulisan skripsi ini dibuat untuk membantu mahasiswa dalam menyelesaikan TA dan menyeragamkan bentuk penulisan. Buku ini menyajikan secara garis besar peta penulisan dan tatacara penyusunan serta penulisan tugas akhir. Akhir kata kami sampaikan selamat menyusun skripsi, kritik dan saran kami terima untuk perbaikan buku pedoman penyusunan penulisan skripsi ini. Yogyakarta, Februari 202",
+      "n minimal 12 SA, minat bakat minimal 8 SA, pengabdian pada masyarakat minimal 6 SA, organisasi dan kepemimpinan minimal 14 SA). 7. Menyelesaikan administrasi keuangan semester berjalan. 2.2. PEMBIMBINGAN SKRIPSI Pembimbing Skripsi adalah seorang tenaga pengajar/dosen yang ditetapkan oleh Program Studi berdasarkan syarat-syarat yang berlaku. Pembimbingan skripsi ditentukan sebagai berikut. 1. Mahasiswa wajib melakukan residensi selama 1 semester pada jadwal dan ruang yang telah ditentukan. 2. Pembimbingan skripsi dilakukan selama kegiatan residensi. 3. Jika mahasiswa berhalangan hadir pada jadwal residensi wajib meminta ijin kepada dosen pembimbing. 4. Setiap selesai melakukan residensi, mahasiswa menuliskan progres hari tersebut pada situs http://bimbingan.uajy.ac.id.",
+      "3 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a DAFTAR ISI KATA PENGANTAR 2 DAFTAR ISI 3 BAB 1. PENDAHULUAN 4 1.1. DEFINISI SKRIPSI 4 1.2. TUJUAN 4 BAB 2. KETENTUAN UMUM 5 2.1. PERSYARATAN PENGAMBILAN TUGAS AKHIR 5 2.2. PEMBIMBINGAN SKRIPSI 5 2.3. TOPIK SKRIPSI 6 2.4. KETENTUAN-KETENTUAN LAIN 7 2.5. PROSEDUR PELAKSANAAN TUGAS AKHIR 7 2.5.1. PENDAFTARAN DAN PENGERJAAN TUGAS AKHIR 7 2.5.2. PENDAFTARAN UJIAN PENDADARAN 10 2.5.3. UJIAN PENDADARAN 10 BAB 3. FORMAT PENULISAN LAPORAN 12 3.1. SISTEMATIKA 12 3.2. TEKNIK PENULISAN 21 3.2.1. Penomoran Bab dan Subbab 21 3.2.2. Penomoran Halaman 21 3.2.3. Judul dan Nomor Gambar / Grafik / Tabel 22 3.2.4. Penulisan Daftar Pustaka 22 3.3. FORMAT PENULISAN NASKAH 26",
+      "mpaikan selamat menyusun skripsi, kritik dan saran kami terima untuk perbaikan buku pedoman penyusunan penulisan skripsi ini. Yogyakarta, Februari 2024 Kaprodi Sistem Informasi Julius Galih Prima Negara S.Kom., M.Kom.",
+      "MAT PENULISAN NASKAH a. Menggunakan halaman ukuran A4 (8,27\" x 11,69\"). b. Ukuran Margin kiri-kanan-atas-bawah: 3,5 cm – 2,5 cm – 2.5 cm – 2,5 cm. c. Jarak spasi : 1,5 (khusus bagian Abstrak, Daftar Isi, dan Daftar lainnya hanya 1 spasi) d. Jenis huruf (Font): Calibri. e. Ukuran/variasi huruf: • Judul Utama : Calibri 16pt, Cetak tebal (bold), rata tengah, dan semua huruf besar (All Caps). • Judul Bab (heading 1) : Calibri 14pt, Cetak tebal (bold), rata tengah, dan semua huruf besar (All Caps). • Judul Sub bab (heading 2, 3, dst) : Calibri 12pt, Cetak tebal (bold), Rata kiri, huruf besar kecil. • Teks : Calibri 12pt, dengan spasi paragraf 1.5. • Intisari : Calibri 10pt, dengan spasi paragraf 1. • Daftar Isi dan daftar–daftar lainnya : Calibri 12pt, dengan spasi paragraf 1. • Judul lampiran : Calibri 14pt, Cetak tebal.",
+      "4 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a BAB 1 PENDAHULUAN 1.1. DEFINISI SKRIPSI Skripsi adalah suatu karya tulis ilmiah berupa paparan tulisan hasil penelitian yang membahas masalah dalam bidang ilmu sesuai program studi yang sedang ditempuh dengan menggunakan kaidah yang berlaku. Skripsi disusun oleh mahasiswa di bawah pengawasan dosen pembimbing untuk memenuhi sebagian persyaratan memperoleh gelar sarjana (Strata 1) pada lingkungan Universitas Atma Jaya Yogyakarta. Skripsi di Program Studi Sistem Informasi, Universitas Atma Jaya Yogyakarta merupakan bentuk Tugas Akhir (TA) yang berupa laporan skripsi yang ditulis oleh mahasiswa sebagai persyaratan akhir pendidikan akademisnya yang memiliki bobot 8 SKS. Pengambilan TA bersamaan dengan Ujian TA (3 SKS). 1.2. TUJUAN Mahasiswa program st"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa jumlah minimal referensi skripsi?",
+    "reference": "15, dengan 80% dari jurnal",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        22
+      ]
+    ],
+    "model_response": "Jumlah minimal referensi skripsi adalah 15 referensi [2].",
+    "sources": [
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 5,
+        "pages": [
+          5
+        ],
+        "score": 0.03306010928961749
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 22,
+        "pages": [
+          22
+        ],
+        "score": 0.03137254901960784
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 6,
+        "pages": [
+          6
+        ],
+        "score": 0.02844163539403516
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 19,
+        "pages": [
+          19
+        ],
+        "score": 0.02803379416282642
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 260,
+        "pages": [
+          260
+        ],
+        "score": 0.027637721755368813
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 21,
+        "pages": [
+          21
+        ],
+        "score": 0.02736726874657909
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "score": 0.026830135039090264
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 17,
+        "pages": [
+          17
+        ],
+        "score": 0.02668564312399929
+      }
+    ],
+    "retrieved_context": [
+      "n minimal 12 SA, minat bakat minimal 8 SA, pengabdian pada masyarakat minimal 6 SA, organisasi dan kepemimpinan minimal 14 SA). 7. Menyelesaikan administrasi keuangan semester berjalan. 2.2. PEMBIMBINGAN SKRIPSI Pembimbing Skripsi adalah seorang tenaga pengajar/dosen yang ditetapkan oleh Program Studi berdasarkan syarat-syarat yang berlaku. Pembimbingan skripsi ditentukan sebagai berikut. 1. Mahasiswa wajib melakukan residensi selama 1 semester pada jadwal dan ruang yang telah ditentukan. 2. Pembimbingan skripsi dilakukan selama kegiatan residensi. 3. Jika mahasiswa berhalangan hadir pada jadwal residensi wajib meminta ijin kepada dosen pembimbing. 4. Setiap selesai melakukan residensi, mahasiswa menuliskan progres hari tersebut pada situs http://bimbingan.uajy.ac.id.",
+      "bel 2.2., Tabel 2.3., dst. 3.2.4. Penulisan Daftar Pustaka a. Menggunakan IEEE Style. Disarankan membuat referensi dengan tools Mendeley atau tools yang lain. b. Jumlah referensi minimal 15 dan 80% dari referensi tersebut harus berasal dari jurnal. c. Sangat disarankan merujuk pada referensi yang berusia kurang dari 10 tahun kecuali referensi tersebut dianggap sangat penting meskipun berusia lebih dari 10 tahun. d. Pengacuan referensi pada Bagian Pokok, perujukan referensi dengan nomor referensinya, misalnya: “seperti pada [3]”, jangan menggunakan “Ref[3]” atau “referensi[3]” kecuali pada awal kalimat seperti “Referensi [1] menyatakan...” f. Urutan penulisan daftar pustaka ditulis berdasarkan urutan perujukan referensi pada bagian pokok tulisan ilmiah. g. Nama pengarang ditulis dengan format: nama belakang, nama depan. h. Gelar tidak perlu disebutkan. i. Jika nama penulis lebih dari enam",
+      "6 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a 5. Mahasiswa yang mengambil TA bersamaan dengan Magang dan berlokasi di luar kota diperkenankan untuk tidak melakukan residensi, namun dengan syarat tetap memberikan laporan kemajuan setiap minggunya kepada dosen pembimbing 1 dan 2 seperti halnya mahasiswa yang melakukan residensi. 6. Topik skripsi dapat diperpanjang maksimal selama satu semester. 7. Perpanjangan topik skripsi di semester berikutnya harus mendapatkan persetujuan dari semua dosen pembimbing serta Ketua Program Studi. Penunjukan Pembimbing berlaku maksimum selama 1 (satu) semester, terhitung sejak awal semester. 2.3. TOPIK SKRIPSI Dalam penyusunan skripsi, mahasiswa program studi Sistem Informasi dapat menentukan sendiri topik skripsi, sesuai dengan minat dan ketertarikan mahasiswa",
+      "teknik/metode yang akan digunakan dalam penelitian. Untuk topik/judul skripsi yang berkaitan dengan analisis, teknik/metode bisa berupa teknik pengumpulan data, teknik analisis data, serta alat/tools yang digunakan untuk pengumpulan dan analisis data. Untuk topik/judul skripsi yang berkaitan dengan pengembangan sistem informasi, teknik/metode bisa berupa teknik pengembangan perangkat lunak. ✓ Beberapa panduan metode pengumpulan data untuk topik/judul skripsi yang berkaitan dengan analisis: ▪ Jika menggunakan kuesioner sertakan: (1) teknik sampling yang digunakan, dan (2) kriteria responden dan jumlah responden yang dibutuhkan. Penentuan jumlah responden harus menggunakan acuan yang bisa dipertanggungjawabkan. Misalnya: menggunakan rumus Slovin, rumus Lame, Hair rule of thumb, dll. ▪ Jika menggunakan teknik wawancara, jelaskan dengan detil siapa saja yang akan diwawancarai. Penentuan siap",
+      "OEFL minimal 500 atau skor IELTS minimal 5,5. 2. Memperoleh Indeks Prestasi Kumulatif (IPK) minimal 3,5. 3. Menyelesaikan minimal 48 SKS dalam masa studi. 4. Mengikuti dan menyampaikan materi dalam satu seminar internasional. 5. Memiliki minimal satu publikasi di jurnal internasional bereputasi. 6. Lulus ujian disertasi dengan nilai minimal B. 7. Menyelesaikan masa studi dalam jangka waktu minimal 3 tahun (6 semester). Dengan memenuhi persyaratan ini, mahasiswa diharapkan dapat menyelesaikan studi doktoral dengan kompetensi yang tinggi, serta siap berkontribusi dalam pengembangan ilmu pengetahuan dan teknologi di tingkat nasional maupun internasional.",
+      "21 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a 5.2. Saran Berisi hal-hal yang masih dapat dikerjakan dengan lebih baik dan dapat dikembangkan lebih lanjut untuk penelitian berikutnya berdasarkan keterbatasan/masalah yang ditemui pada saat proses pengerjaan tugas akhir. 3. Bagian ‘Akhir’ terdiri dari: a) Daftar Pustaka Daftar Pustaka berisi semua referensi yang diacu dalam laporan Skripsi. Format sesuai dengan ketentuan tentang Daftar Pustaka. Semua referensi yang terdapat dalam daftar pustaka harus diacu dalam bagian inti. Referensi yang tidak pernah diacu dalam bagian sebelumnya tidak boleh ada dalam daftar pustaka. b) Lampiran-lampiran (jika ada) 3.2. TEKNIK PENULISAN 3.2.1. Penomoran Bab dan Subbab a. Bab dinomori dengan menggunakan angka romawi. b. Subbab dinomori dengan menggunakan angk",
+      "4 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a BAB 1 PENDAHULUAN 1.1. DEFINISI SKRIPSI Skripsi adalah suatu karya tulis ilmiah berupa paparan tulisan hasil penelitian yang membahas masalah dalam bidang ilmu sesuai program studi yang sedang ditempuh dengan menggunakan kaidah yang berlaku. Skripsi disusun oleh mahasiswa di bawah pengawasan dosen pembimbing untuk memenuhi sebagian persyaratan memperoleh gelar sarjana (Strata 1) pada lingkungan Universitas Atma Jaya Yogyakarta. Skripsi di Program Studi Sistem Informasi, Universitas Atma Jaya Yogyakarta merupakan bentuk Tugas Akhir (TA) yang berupa laporan skripsi yang ditulis oleh mahasiswa sebagai persyaratan akhir pendidikan akademisnya yang memiliki bobot 8 SKS. Pengambilan TA bersamaan dengan Ujian TA (3 SKS). 1.2. TUJUAN Mahasiswa program st",
+      "aiknya jangan menuliskan judul papernya, cukup referensi saja. Misalnya cukup dinuliskan: “Adi et al. [2] melakukan penelitian tentang …”, jangan menuliskan: “Adi et al. [2] melakukan penelitian dengan judul “Analisis Kepuasan Pengguna dengan Metode End-User Computing Satisfaction””. • Aturan penulisan nama penulis pada seluruh naskah skripsi hanya dituliskan nama belakang penulis saja, bukan nama lengkap. Contoh: nama penulis: Prima Adi, yang dituliskan dalam narasi: “Adi [2] melakukan …”. Jika penulis ada 2 gunakan kedua nama belakang penulis, misalnya: Adi & Suprapto [2]. Jika penulis lebih dari 2 gunakan “dkk.”, misalnya: Adi dkk. [2]. • Bagian tabel pembanding berisi perbandingan antara paper-paper rujukan dengan usulan judul yang akan diangkat. Tujuan pembuatan tabel: ✓ Meyakinkan pembaca bahwa judul yang anda angkat belum pernah ada yang mengerjakan. ✓ Melihat perbedaan/kebaruan a"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Font apa yang dipakai untuk menulis skripsi?",
+    "reference": "Calibri",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        26
+      ]
+    ],
+    "model_response": "Font yang dipakai untuk menulis skripsi adalah Times New Roman.  \n- Judul bab dan header menggunakan Times New Roman ukuran 14 pt.  \n- Isi laporan menggunakan Times New Roman ukuran 12 pt.  \n\n[1] (Pedoman‑Skripsi‑2024‑v1.pdf hlm. 20‑21)",
+    "sources": [
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 13,
+        "pages": [
+          13
+        ],
+        "score": 0.030309988518943745
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "score": 0.03021353930031804
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 19,
+        "pages": [
+          19
+        ],
+        "score": 0.030090497737556562
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 23,
+        "pages": [
+          23
+        ],
+        "score": 0.02982456140350877
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 20,
+        "pages": [
+          20
+        ],
+        "score": 0.02938045560996381
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "score": 0.028125
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 2,
+        "pages": [
+          2
+        ],
+        "score": 0.02788769549651404
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 21,
+        "pages": [
+          21
+        ],
+        "score": 0.027272727272727275
+      }
+    ],
+    "retrieved_context": [
+      "13 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a • Latar Belakang belum menjelaskan tentang solusi pemecahan masalah yang akan diangkat dalam skripsi. Solusi baru akan muncul pada bagian Tujuan Penelitian. Jadi pastikan di bagian Latar Belakang (biasanya di paragraf terakhir) anda tidak menjelaskan dulu tentang apa yang akan dikerjakan. Contohnya: “Berdasarkan penjelasan akan pentingnya manajemen risiko diatas maka skripsi dengan judul Perancangan Manajemen Risiko pada Lembaga X ini diangkat.” (Kalimat di atas adalah contoh yang salah). • Penulisan latar belakang dimulai dari penjelasan hal yang bersifat umum lalu paragraf demi paragraf mengerucut menjadi lebih spesifik, sampai mendekati rumusan masalah yang akan diangkat. • Pastikan setiap paragraf memiliki ide pokok yang akan dijelaskan. • S",
+      "persyaratan akhir pendidikan akademisnya yang memiliki bobot 8 SKS. Pengambilan TA bersamaan dengan Ujian TA (3 SKS). 1.2. TUJUAN Mahasiswa program studi Sistem Informasi Universitas Atma Jaya Yogyakarta diwajibkan untuk menyusun skripsi sebagai rangkuman pendidikan selama mengikuti jenjang pendidikan tingkat S-1. Penulisan skripsi sebagai wujud dari Tugas Akhir merupakan bagian dari kurikulum program studi Sistem Informasi Universitas Atma Jaya Yogyakarta dan merupakan syarat mutlak kelulusan di program studi. Tugas penyusunan skripsi dilaksanakan dengan tujuan agar: a. Mahasiswa mampu menyusun dan menulis suatu karya ilmiah, sesuai dengan bidang ilmu yang ditempuh. b. Mahasiswa mampu melakukan penelitian mulai dari merumuskan masalah, mengolah data, mengumpulkan data, menganalisis, menarik suatu kesimpulan. c. Membantu mahasiswa menyampaikan, menggunakan, dan mengaplikasikan ilmu penge",
+      "teknik/metode yang akan digunakan dalam penelitian. Untuk topik/judul skripsi yang berkaitan dengan analisis, teknik/metode bisa berupa teknik pengumpulan data, teknik analisis data, serta alat/tools yang digunakan untuk pengumpulan dan analisis data. Untuk topik/judul skripsi yang berkaitan dengan pengembangan sistem informasi, teknik/metode bisa berupa teknik pengembangan perangkat lunak. ✓ Beberapa panduan metode pengumpulan data untuk topik/judul skripsi yang berkaitan dengan analisis: ▪ Jika menggunakan kuesioner sertakan: (1) teknik sampling yang digunakan, dan (2) kriteria responden dan jumlah responden yang dibutuhkan. Penentuan jumlah responden harus menggunakan acuan yang bisa dipertanggungjawabkan. Misalnya: menggunakan rumus Slovin, rumus Lame, Hair rule of thumb, dll. ▪ Jika menggunakan teknik wawancara, jelaskan dengan detil siapa saja yang akan diwawancarai. Penentuan siap",
+      " Jaya Yogyakarta dan tahun pembuatan proposal. • Halaman kedua adalah \"1. Deskripsi Perusahaan, 2. Visi, Misi dan Tujuan Perusahaan, 3. Struktur Organisasi”. 4.2. Penulisan Laporan Magang • Ukuran kertas A4, dengan batas atas 4 cm, batas kiri 4 cm, batas kanan 3 cm, dan batas bawah 3 cm.Font yang digunakan untuk judul laporan dan header dari setiap bab adalah Times New Roman ukuran 14pt. Font yang digunakan untuk isi laporan adalah Times New Roman ukuran 12pt, spasi 1,5. Font yang digunakan untuk bagian code/query (jika ada) adalah Courier New ukuran 10pt, spasi 1. • Halaman cover terdiri dari judul \"LAPORAN MAGANG\", logo UAJY, identitas penyusun laporan yang terdiri dari Nama lengkap dan NPM serta identitas program studi yakni Program Studi Sistem Informasi Fakultas Teknologi Industri Universitas Atma Jaya Yogyakarta dan tahun pembuatan laporan. • Halaman kedua terdiri dari judul \"HALAM",
+      "20 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a ▪ Jika menggunakan teknik studi dokumen (mempelajari dokumen-dokumen yang sudah ada), jelaskan dokumen-dokumen apa saja yang dibutuhkan. Sebagai contoh: - jika topik skripsi mengevaluasi manajemen risiko, maka dibutuhkan dokumen-dokumen yang berkaitan dengan pengelolaan risiko yang telah dimiliki oleh organisasi; - jika topik skripsi mengupgrade antarmuka sebuah sistem maka dibutuhkan dokumentasi pembangunan sistem sebelumnya. ✓ Untuk topik/judul skripsi yang berkaitan dengan analisis, deskripsikan dengan jelas metode-metode yang dibutuhkan untuk menganalisis data yang sudah didapatkan. Misalnya: jika penelitian menguji pengaruh antara sebuah variabel dengan variabel lain, maka bisa digunakan metode regresi berganda, Sequential Equation Modellin",
+      "4 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a BAB 1 PENDAHULUAN 1.1. DEFINISI SKRIPSI Skripsi adalah suatu karya tulis ilmiah berupa paparan tulisan hasil penelitian yang membahas masalah dalam bidang ilmu sesuai program studi yang sedang ditempuh dengan menggunakan kaidah yang berlaku. Skripsi disusun oleh mahasiswa di bawah pengawasan dosen pembimbing untuk memenuhi sebagian persyaratan memperoleh gelar sarjana (Strata 1) pada lingkungan Universitas Atma Jaya Yogyakarta. Skripsi di Program Studi Sistem Informasi, Universitas Atma Jaya Yogyakarta merupakan bentuk Tugas Akhir (TA) yang berupa laporan skripsi yang ditulis oleh mahasiswa sebagai persyaratan akhir pendidikan akademisnya yang memiliki bobot 8 SKS. Pengambilan TA bersamaan dengan Ujian TA (3 SKS). 1.2. TUJUAN Mahasiswa program st",
+      "2 | P e d o m a n S k r i p s i P r o g r a m S t u d i S i s t e m I n f o r m a s i U n i v e r s i t a s A t m a J a y a Y o g y a k a r t a KATA PENGANTAR Setiap lulusan Program Studi Sistem Informasi (Prodi SI), Universitas Atma Jaya Yogyakarta (UAJY) dituntut untuk dapat membuat suatu karya yang kemudian dituliskan dalam bentuk karya ilmiah/ skripsi sebagai bagian dari Tugas Akhir (TA). Karya ilmiah /skripsi mahasiswa adalah bentuk dokumentasi pencapaian mahasiswa dalam tugas belajarnya. Buku pedoman penulisan skripsi ini dibuat untuk membantu mahasiswa dalam menyelesaikan TA dan menyeragamkan bentuk penulisan. Buku ini menyajikan secara garis besar peta penulisan dan tatacara penyusunan serta penulisan tugas akhir. Akhir kata kami sampaikan selamat menyusun skripsi, kritik dan saran kami terima untuk perbaikan buku pedoman penyusunan penulisan skripsi ini. Yogyakarta, Februari 202",
+      "ada) 3.2. TEKNIK PENULISAN 3.2.1. Penomoran Bab dan Subbab a. Bab dinomori dengan menggunakan angka romawi. b. Subbab dinomori dengan menggunakan angka latin dengan mengacu pada nomor bab atau subbab dimana bagian ini terdapat. Contoh: BAB I. PENDAHULUAN …… (Judul Bab) 1.1. Latar Belakang (Judul Subbab) d. Penulisan nomor dan judul bab di tengah dengan huruf besar, ukuran font 14, bold. e. Penulisan nomor dan judul subbab dimulai dari kiri, dimulai dengan huruf besar, ukuran font 12, bold. 3.2.2. Penomoran Halaman Nomor halaman ditulis dengan angka latin. Posisi di tengah bawah (2 cm dari bawah). Khusus untuk lembar judul, nomor halaman tidak perlu ditampilkan nomor halamannya dan tidak dihitung."
+    ],
+    "correctness": 0,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa semester maksimal cuti studi mahasiswa sarjana?",
+    "reference": "2 semester",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        44
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        45
+      ]
+    ],
+    "model_response": "Berapa semester maksimal cuti studi mahasiswa sarjana?  \nMahasiswa Program Sarjana (S1) dapat mengambil cuti studi maksimal **2 (dua) semester** (baik berurutan maupun tidak) [5].",
+    "sources": [
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 44,
+        "pages": [
+          44,
+          45
+        ],
+        "score": 0.03306010928961749
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 42,
+        "pages": [
+          42,
+          43
+        ],
+        "score": 0.03159203980099502
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 44,
+        "pages": [
+          44,
+          45
+        ],
+        "score": 0.03149801587301587
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 44,
+        "pages": [
+          44,
+          45
+        ],
+        "score": 0.03128054740957967
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 44,
+        "pages": [
+          44
+        ],
+        "score": 0.03128054740957967
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 42,
+        "pages": [
+          42,
+          43
+        ],
+        "score": 0.03125763125763126
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 45,
+        "pages": [
+          45
+        ],
+        "score": 0.031099324975891997
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 66,
+        "pages": [
+          66,
+          67
+        ],
+        "score": 0.03055037313432836
+      }
+    ],
+    "retrieved_context": [
+      "ksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 1 (satu) semester c. Mahasiswa yang diizinkan cuti studi tidak diperkenankan melakukan kegiatan akademik dan menggunakan fasilitas apapun dari Universitas Atma Jaya Yogyakarta. 3. Mahasiswa Program Magister (S2) a. Syarat cuti studi : • Mahasiswa telah mengikuti kegiatan akademik sekurang-kurangnya 2 (dua)semester. • Pada semester sebelumnya berstatus mahasiswa aktif. b. Maksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 1 (satu) semester c. Mahasiswa yang diizinkan cuti studi tidak diperkenankan melakukan kegiatanakademik dan menggunakan fasilitas apapun dari Universitas Atma Jaya Yogyakarta. 4. Mahasiswa Program Doktor (S3) a. Syarat cuti studi : • Mahasiswa telah mengikuti kegiatan akademik sekurang-kurangnya 2 (dua)semester. • Pada semester sebelumnya berstatus mahasiswa aktif. b. Maksimal cuti studi yang da",
+      "a Tidak Aktif Program Sarjana, Pendidikan Profesi, Magister, dan Doktor. Ketentuan cuti studi adalah sebagai berikut: 1. Mahasiswa Program Sarjana (S1) a. Syarat cuti studi:",
+      "h mengikuti kegiatan akademik sekurang-kurangnya 2 (dua)semester. • Pada semester sebelumnya berstatus mahasiswa aktif. b. Maksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 2 (dua) semester c. Mahasiswa yang diizinkan cuti studi tidak diperkenankan melakukan kegiatanakademik dan menggunakan fasilitas apapun dari Universitas Atma Jaya Yogyakarta. Prosedur cuti studi adalah sebagai berikut: 1. Permohonan cuti studi diajukan oleh mahasiswa yang bersangkutan melalui Kantor Admisi dan Akademik (KAA) pada masa herregistrasi 2. Mengisi formulir yang telah disediakan melalui laman https://kaa.uajy.ac.id/form-permohonancuti-studi/, dengan dilampiri : a. Surat keterangan dari fakultas yang menyatakan yang bersangkutan telah lolos evaluasi studi 2 (dua) tahun dan tidak sedang mengerjakan tugas akhir atau skripsi(untuk Program Sarjana/S1). b. Surat keterangan/rekomendasi dari Ketua Pr",
+      "asi studi 2 (dua) tahun dan tidak sedang mengerjakan tugas akhir atau skripsi(untuk Program Sarjana/S1). b. Surat keterangan/rekomendasi dari Ketua Program Studi (untuk Program Pendidikan Profesi, Program Magister dan Program Doktor). 3. Mahasiswa yang diizinkan cuti studi akan mendapatkan Surat Cuti Studi. 4. Mahasiswa yang akan aktif kembali setelah cuti studi wajib mengajukan permohonan aktif kembali kepada Kepala Kantor Admisi dan Akademik dan dilayani pada masa herregistrasi. 5. Jumlah Satuan Kredit Semester (SKS) yang bisa diambil dihitung berdasarkan pada indeks prestasi (IP) terakhir pada saat mengajukan cuti studi. 6. Pengambilan mata kuliah setelah cuti studi tergantung pada penawaran mata kuliah pada semester yang bersangkutan. M. Mahasiswa Tidak Aktif 1. Mahasiswa Tidak Aktif tidak berhak memperoleh pelayanan akademik maupun administrasi ataupun menggunakan fasilitas apapun d",
+      "26 Buku Pedoman UAJY • Mahasiswa telah mengikuti kegiatan akademik sekurang-kurangnya 2 (dua) tahun. • Mahasiswa telah lolos evaluasi studi 2 (dua) tahun. • Mahasiswa tidak sedang mengerjakan Tugas Akhir atau Skripsi. • Pada semester sebelumnya berstatus mahasiswa aktif. b. Maksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 2 (dua) semester, baik berurutan maupun tidak. c. Mahasiswa yang diizinkan cuti studi tidak diperkenankan melakukan kegiatan akademik dan menggunakan fasilitas apapun dari Universitas Atma Jaya Yogyakarta. 2. Mahasiswa Program Pendidikan Profesi a. Syarat cuti studi : • Mahasiswa telah mengikuti kegiatan akademik sekurang-kurangnya 2 (dua)semester. • Pada semester sebelumnya berstatus mahasiswa aktif. b. Maksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 1 (satu) semester c. Mahasiswa yang diizinkan cuti studi tidak diperkenankan melakukan ",
+      "hasiswa yang telah lulus ujian skripsi//tesis/disertasi/tugas akhir tetapi belum dinyatakan kelulusannya dalam yudisium pada semester yang sedang berlangsung, wajib membayar SPP Tetap sampai dengan yudisium; • Mahasiswa yang akan yudisium harus tercatat sebagai mahasiswa aktif; • Pelaksanaan yudisium diatur dan ditetapkan oleh Fakultas • Mahasiswa yang akan mengikuti yudisium pada bulan Februari atau Agustus, akan dikenakan SPP Tetap/Uang Kuliah Tunggal (UKT) sebesar 30% L. Cuti Studi Cuti Studi adalah mahasiswa tidak mengikuti kegiatan akademik dalam jangka waktu tertentu atas persetujuan Kepala Kantor Admisi dan Akademik (KAA). Berdasarkan SK Rektor Nomor 109/LA/CT.MHS/REV/2024 tentang Perubahan Ketentuan Mahasiswa Cuti Studi dan Mahasiswa Tidak Aktif Program Sarjana, Pendidikan Profesi, Magister, dan Doktor. Ketentuan cuti studi adalah sebagai berikut: 1. Mahasiswa Program Sarjana (S1",
+      "Program Pendidikan 27 • Mahasiswa telah mengikuti kegiatan akademik sekurang-kurangnya 2 (dua) tahun. • Mahasiswa telah lolos evaluasi studi 2 (dua) tahun. • Mahasiswa tidak sedang mengerjakan Tugas Akhir atau Skripsi. • Pada semester sebelumnya berstatus mahasiswa aktif. b. Maksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 2 (dua) semester, baik berurutan maupun tidak. c. Mahasiswa yang diizinkan cuti studi tidak diperkenankan melakukan kegiatan akademik dan menggunakan fasilitas apapun dari Universitas Atma Jaya Yogyakarta. 2. Mahasiswa Program Pendidikan Profesi a. Syarat cuti studi : • Mahasiswa telah mengikuti kegiatan akademik sekurang-kurangnya 2 (dua)semester. • Pada semester sebelumnya berstatus mahasiswa aktif. b. Maksimal cuti studi yang dapat diberikan kepada mahasiswa adalah 1 (satu) semester c. Mahasiswa yang diizinkan cuti studi tidak diperkenankan melakukan",
+      "h melampaui masa studi normal (Masa Tempuh Kurikulum) wajib membayar biaya herregistrasi dan SPP Variabel sesuai dengan jumlah SKS yang akan ditempuh apabila mengulang matakuliah. 9. Batas Waktu Studi Mahasiswa Program Profesi Memperhatikan Perturan Rektor nomor 13/LA/Perat/2025 tentang Pemutusan Hak Studi Mahasiswa Program Sarjana, Program Profesi dan Program Doktor, maka batas waktu studi maksimal program profesi yaitu dua kali masa tempuh kurikulum, termasuk cuti studi; 10.Batas Waktu Studi Mahasiswa Program Doktor Memperhatikan Perturan Rektor nomor 13/LA/Perat/2025 tentang Pemutusan Hak Studi Mahasiswa Program Sarjana, Program Profesi dan Program Doktor, maka batas waktu studi maksimal program profesi yaitu dua kali masa tempuh kurikulum, termasuk cuti studi; 11.Kualifikasi Yudisium Dan Predikat Kelulusan Yudisium adalah penentuan kelulusan dan nilai kelulusan dari program studi Sar"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa persen kehadiran minimal untuk ikut UAS?",
+    "reference": "75%",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        54
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        55
+      ]
+    ],
+    "model_response": "Mahasiswa wajib mengikuti kegiatan perkuliahan sekurang‑kurangnya **75%** dari jumlah pertemuan dalam satu semester untuk dapat mengikuti Ujian Akhir Semester [1].",
+    "sources": [
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 48,
+        "pages": [
+          48,
+          49
+        ],
+        "score": 0.031754032258064516
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 48,
+        "pages": [
+          48,
+          49
+        ],
+        "score": 0.03137254901960784
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 40,
+        "pages": [
+          40,
+          41
+        ],
+        "score": 0.02886178861788618
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 48,
+        "pages": [
+          48,
+          49
+        ],
+        "score": 0.028404512489927477
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 90,
+        "pages": [
+          90
+        ],
+        "score": 0.028125
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 260,
+        "pages": [
+          260
+        ],
+        "score": 0.023973585989089864
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 36,
+        "pages": [
+          36,
+          37
+        ],
+        "score": 0.01639344262295082
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 54,
+        "pages": [
+          54,
+          55
+        ],
+        "score": 0.01639344262295082
+      }
+    ],
+    "retrieved_context": [
+      "sensi dosen dan mahasiswa penting dilakukan untuk menghitung jumlah kehadiran sesuai bobot sks. 2. Sistem presensi pada media/platform perkuliahan bermacam-macam, misalnya unduh attendance list Ms Teams yang diunggah ke SPKP, atau daftar mahasiswa yang mengerjakan kuis atau mengumpulkan tugas di LMS UAJY. Baik LMS UAJY maupun Ms Teams belum terintegrasi dengan SPKP sehingga dosen harus mengintegrasikan secara manual berbagai sumber identifikasi presensi tersebut dengan melakukan verifikasi presensi di SPKP. 3. Dosen wajib melakukan verifikasi kehadiran mahasiswa dan dosen, serta mengisi topik perkuliahan melalui SPKP. 4. Dosen diharapkan melakukan verifikasi SPKP segera setelah perkuliahan selesai, agar pemutakhiran kehadiran mahasiswa dapat berjalan secara kontinyu, mengingat informasi tersebut akan dipergunakan oleh mahasiswa maupun orangtua mahasiswa untuk memantau aktivitas perkuliah",
+      "lam Sistem Penilaian Kinerja Pegawai (SPKP). 3. Integrasi Presensi Pengintegrasian sistem presensi diperlukan untuk penghitungan jumlah kehadiran mahasiswa maupun dosen, untuk pemenuhan persyaratan mengikuti UAS. Selain itu integrasi sistem presensi juga diperlukan untuk pemenuhan penjaminan mutu proses pembelajaran terkait jumlah pertemuan, durasi sks dianggap penuh, serta materi pembelajaran yang diberikan dalam satu semester. Proses bisnis integrasi presensi perkuliahan di UAJY dapat dilihat dalam Gambar 1. Presensi Pembelajaran Luring Hal-hal teknis yang harus diperhatikan terkait integrasi presensi pembelajaran luring: 1. Dalam sistem pembelajaran luring, presensi dosen dan mahasiswa penting dilakukan untuk menghitung jumlah kehadiran riil. 2. Sistem presensi peserta dapat dilakukan dengan QR. Dosen dapat mengintegrasikan secara manual berbagai sumber identifikasi presensi tersebut ",
+      "er akan disampaikan secara tertulis. • Nilai yang dapat diakui minimal B 2. Pindah Kuliah dari Perguruan Tinggi lain untuk Program Sarjana UAJY hanya menerima mahasiswa pindahan dari Program Studi S1 dan tidak menerima pindahan dari Program Diploma, dengan ketentuan sebagai berikut : a. Status Akreditasi Perguruan Tinggi dan Program Studi asal minimal sama dengan Akreditasi UAJY dan Program Studi yang dituju. b. Mahasiswa aktif pada semester sebelumnya.",
+      "han CPMK dan/atau CPL. Harus juga dijelaskan aturan proses pelaksanaan pembelajaran MK yang dimaksud. b. Dosen harus menyediakan akses pada materi perkuliahan/sumber belajar dan tugas/latihan/kuis, yang memungkinkan dan membantu mahasiswa untuk dapat belajar mandiri c. Dosen harus mengupayakan agar materi ajar/sumber belajar/tugas/latihan/kuis dan referensi serta materi digital resources lainnya dapat terdokumentasi dengan baik di LMS UAJY sehingga mudah ditelusuri untuk keperluan monev penjaminan mutu. Jika menggunakan media platform lain (rekaman Ms Teams/Video/Youtube, dan sebagainya), tautannya harus diintegrasikan ke LMS UAJY. d. Dosen wajib mengisikan materi bahasan pembelajaran yang diberikan serta melaporkan media yang dipakai ke dalam Sistem Penilaian Kinerja Pegawai (SPKP). 3. Integrasi Presensi Pengintegrasian sistem presensi diperlukan untuk penghitungan jumlah kehadiran maha",
+      "72 Buku Pedoman UAJY c. Nilai yang dapat diakui untuk pindah program studi sebagaimana dimaksud dalam diktum ini minimal B. d. Keputusan mengenai informasi mata kuliah yang dapat ditransfer disampaikan secara tertulis. Ketiga : Pindah Kuliah dari Perguruan Tinggi lain untuk Program Sarjana : a. UAJY hanya menerima mahasiswa pindahan dari Program Studi S1 dan tidak menerima pindahan dari Program Diploma dengan ketentuan: 1) Status akreditasi perguruan tinggi dan program studi asal minimal sama dengan Akreditasi UAJY dan Program Studi yang dituju. 2) Jumlah SKS mata kuliah yang dapat ditransfer/diakui maksimal adalah 40 (empat puluh) SKS. 3) Nilai mata kuliah yang dapat ditransfer minimal B. 4) UAJY tidak menerima pindahan mahasiswa asing dari perguruan tinggi lain. b. Prosedur dan persyaratan : 1) Mengajukan permohonan pindah Perguruan Tinggi kepada Wakil Rektor I melalui Kantor Admisi da",
+      "OEFL minimal 500 atau skor IELTS minimal 5,5. 2. Memperoleh Indeks Prestasi Kumulatif (IPK) minimal 3,5. 3. Menyelesaikan minimal 48 SKS dalam masa studi. 4. Mengikuti dan menyampaikan materi dalam satu seminar internasional. 5. Memiliki minimal satu publikasi di jurnal internasional bereputasi. 6. Lulus ujian disertasi dengan nilai minimal B. 7. Menyelesaikan masa studi dalam jangka waktu minimal 3 tahun (6 semester). Dengan memenuhi persyaratan ini, mahasiswa diharapkan dapat menyelesaikan studi doktoral dengan kompetensi yang tinggi, serta siap berkontribusi dalam pengembangan ilmu pengetahuan dan teknologi di tingkat nasional maupun internasional.",
+      "upa pembebasan biaya kuliah penuh dan pemberian uang saku bulanan untuk mahasiswa. n. Beasiswa Sleman Pintar Beasiswa Sleman Pintar adalah penerimaan mahasiswa baru kerjasama UAJY dengan pemerintah daerah kabupaten sleman. Beasiswa ini memberikan fasilitas berupa pembebasan biaya kuliah penuh bagi calon mahasiswa yang berasal dari kabupaten sleman. 4. Program PMB Rekognisi Pembelajaran Lampau (RPL) Program PMB Rekognisi Pembelajaran Lampau (RPL) adalah jalur penerimaan mahasiswa baru yang mengakui capaian pembelajaran calon mahasiswa yang diperoleh dari pendidikan formal atau nonformal atau informal, dan/atau pengalaman kerja sebagai dasar untuk melanjutkan pendidikan formal dan untuk melakukan penyetaraan dengan kualifikasi tertentu a. RPL dilaksanakan pada program studi dengan status terakreditasi minimal (baik sekali) dan telah menghasilkan lulusan dari mahasiswa dengan status awal pe",
+      ", dengan persetujuan Wakil Dekan I/Ketua Program Studi. e. Fakultas wajib mengganti hari libur Nasional ke hari Sabtu atau hari yang ditentukan fakultas dan dijadwalkan sejak awal kuliah. f. Pada setiap kegiatan perkuliahan dosen wajib melaksanakan pemeriksaan kehadiran mahasiswa. g. Mahasiswa wajib melakukan presensi pada waktu mengikuti kegiatan perkuliahan. h. Mahasiswa wajib mengikuti kegiatan perkuliahan sekurang-kurangnya 75% dari jumlah pertemuan kegiatan perkuliahan dalam satu semester untuk dapat mengikuti Ujian Akhir Semester. i. Tidak ada izin tidak hadir kuliah, ketidakhadiran berupa sakit, alpha atau izin yang dibuat oleh mahasiswa secara personal, dicatat sebagai tidak hadir. j. Jika ada mahasiswa tidak hadir karena penugasan fakultas/universitas, dianggap hadir (ikut kuliah secara mbkm). k. Mahasiswa wajib menyelesaikan semua tugas praktikum, penyusunan laporan, makalah da"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa SKS yang bisa diambil mahasiswa sarjana dengan IP di atas 3,00?",
+    "reference": "24 SKS",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        62
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        63
+      ]
+    ],
+    "model_response": "Mahasiswa sarjana dengan IP di atas 3,00 dapat mengambil **24 SKS** per semester. [2]",
+    "sources": [
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 60,
+        "pages": [
+          60,
+          61
+        ],
+        "score": 0.03252247488101534
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 62,
+        "pages": [
+          62,
+          63
+        ],
+        "score": 0.03137254901960784
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 243,
+        "pages": [
+          243
+        ],
+        "score": 0.028814262023217248
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 68,
+        "pages": [
+          68,
+          69
+        ],
+        "score": 0.02790262172284644
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 70,
+        "pages": [
+          70,
+          71
+        ],
+        "score": 0.026779422128259338
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 243,
+        "pages": [
+          243
+        ],
+        "score": 0.0261986301369863
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 254,
+        "pages": [
+          254,
+          255
+        ],
+        "score": 0.01639344262295082
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 44,
+        "pages": [
+          44,
+          45
+        ],
+        "score": 0.016129032258064516
+      }
+    ],
+    "retrieved_context": [
+      "studi mahasiswa, beban kerja dosen, pengalaman belajar, dan beban penyelenggaraan program. b. Perencanaan Beban Studi adalah penyusunan program akademik oleh mahasiswa dengan bimbingan Pembimbing Akademik berdasarkan syarat dan peraturan yang berlaku. c. Beban Kredit Semester adalah jumlah SKS maksimal yang dapat diambil mahasiswa dalam satu semester. 1) Pada semester pertama, setiap mahasiswa baru wajib mengambil sejumlah mata kuliah yang telah ditentukan oleh Fakultas masing-masing. 2) Beban kredit semester mahasiswa ditentukan atas dasar Indeks Prestasi (IP) studi mahasiswa pada semester sebelumnya. 3) IP adalah bilangan yang menunjukkan tingkat keberhasilan mahasiswa secara kuantitatif yang merupakan jumlah kumulatif dari perkalian kredit (K) dan bobot nilai (N) dari tiap mata kuliah dibagi dengan jumlah kredit semester yang direncanakan ( Σ K). I = Σ( KN ) Σ K Berdasarkan SK Rektor ",
+      "44 Buku Pedoman UAJY Atma Jaya Yogyakarta, maka jumlah SKS yang dapat direncanakan oleh mahasiswa pada suatu semester didasarkan pada IPS (Indeks Prestasi Semester), dengan ketentuan seperti tertera dalam Tabel A-3: Tabel A-3 Program IP Jumlah SKS yang dapat direncanakan Sarjana < 3,00 > 3,00 21 SKS 24 SKS Q. Kuliah Kerja Nyata (KKN) Berdasarkan Surat Keputusan Rektor Universitas Atma Jaya Yogyakarta nomor 108/HP/KKN/2010 tentang Peraturan Kuliah Kerja Nyata Universitas Atma Jaya Yogyakarta, KKN merupakan bentuk kegiatan akademik yang terkait dengan kegiatan Pengabdian kepada Masyarakat yang dilakukan secara interdisipliner dan intrakurikuler. Pelaksanaannya dikoordinir oleh Lembaga Penelitian dan Pengabdian pada Masyarakat (LPPM) UAJY. KKN adalah aktivitas akademik wajib UAJY yang dilaksanakan dengan bobot 2 SKS. Syarat lulus Kuliah Kerja Nyata adalah dengan nilai minimal C. LPPM UAJY m",
+      "mahasiswa dengan capaian tertentu. Pemenuhan persyaratan khusus ini menjadi bagian dari upaya memastikan lulusan memiliki kompetensi praktis yang sesuai dengan kebutuhan dunia kerja. 8.1 Mata Kuliah Pilihan Mahasiswa wajib mengambil 12 SKS mata kuliah pilihan (setara 4 mata kuliah masing-masing 3 SKS) pada Semester 6 setelah memenuhi persyaratan minimal 100 SKS yang telah diakui. Mahasiswa dianjurkan memilih mata kuliah pilihan yang selaras dengan jalur konsentrasi yang diminati. Mata kuliah pilihan dikelompokkan ke dalam beberapa rumpun konsentrasi, sehingga mahasiswa dapat memperdalam kompetensi pada bidang tertentu sesuai minat karier yang ingin ditekuni. 8.2 Magang / Living Lab Semester 7 dirancang sebagai Living Lab industri riil selama satu semester penuh, dengan total 16 SKS yang terdiri dari lima mata kuliah magang yang WAJIB diambil bersamaan. Persyaratan pelaksanaan Magang/Livi",
+      "eh setiap mahasiswa selama mengikuti semester antara adalah 9 SKS atau maksimal 3 matakuliah, tanpa memperhatikan IPK atau IPS semester sebelumnya. h. Indeks Prestasi Semester Antara tidak dapat digunakan sebagai pedoman pengambilan SKS semester regular; i. Batas minimal dan batas maksimal jumlah mahasiswa untuk setiap matakuliah ditetapkan oleh masingmasing Fakultas dengan mempertimbangkan efektivitas dan mutu proses belajar mengajar; j. Mahasiswa yang terdaftar/herregistrasi pada semester genap tahun akademik berjalan dapat mengikuti semester antara dengan membayar SPP variabel sesuai dengan ketentuan; k. Mahasiswa yang tidak terdaftar/herregistrasi pada semester genap tahun akademik berjalan dapat mengikuti semester antara dengan ketentuan wajib membayar biaya SPP tetap serta membayar SPP variabel sesuai dengan ketentuan; l. Semester Antara berlaku untuk Mahasiswa Program Sarjana kecu",
+      "kan tinggi dan menerapkan sistem penjaminan mutu internal dan eksternal. 4. Persyaratan Persyaratan mahasiswa UAJY untuk dapat mendaftarkan diri mengikuti program Fast Track S1S2 UAJY sebagai berikut : - Mahasiswa telah menempuh paling sedikit 5 semester pada program Sarjana dan lulus paling sedikit 100 SKS dengan IPK paling rendah 3,25 dan nilai minimum C - Program studi yang terkait dapat menetapkan jumlah SKS lulus lebih banyak dari 100 SKS atas ijin Universitas yang dituangkan dalam Surat Edaran Wakil Rektor Bidang Akademik. - Mahasiswa maksimal berada di semester VII (tercatat sebagai mahasiswa program fast track S1-S2 UAJY pada semester VIII) - Mahasiswa bersedia menandatangani surat pernyataan bermeterai yang telah disiapkan oleh Universitas sebagai mahasiswa peserta program fast track S1-S2 UAJY - Mahasiswa dapat mengikuti Fast Track mulai semester VII (Pendaftaran di semester VI",
+      "a satu semester penuh, dengan total 16 SKS yang terdiri dari lima mata kuliah magang yang WAJIB diambil bersamaan. Persyaratan pelaksanaan Magang/Living Lab: • Telah lulus minimal 110 SKS yang diakui oleh Program Studi.",
+      "SKS. Mahasiswa minimal harus mengambil matakuliah wajib 9 SKS, matakuliah peminatan 3 SKS, dan matakuliah proposal, seminar kemajuan dan disertasi sebesar 36 SKS. C.4.5. PROFIL LULUSAN Profil lulusan yang diharapkan dari alumni program doktoral Teknologi Informasi yang diharapkan dicantumkan pada Tabel 1. Tabel 5. Profil Lulusan Program Studi DTI UAJY Kode PL Deskripsi Profil Lulusan PL1 Mampu mengembangkan pengetahuan atau teknologi baru yang beretika di bidang Teknologi Informasi- khususnya di bidang Innovation in Data Science, Intelligent Informatics, atau",
+      "asi studi 2 (dua) tahun dan tidak sedang mengerjakan tugas akhir atau skripsi(untuk Program Sarjana/S1). b. Surat keterangan/rekomendasi dari Ketua Program Studi (untuk Program Pendidikan Profesi, Program Magister dan Program Doktor). 3. Mahasiswa yang diizinkan cuti studi akan mendapatkan Surat Cuti Studi. 4. Mahasiswa yang akan aktif kembali setelah cuti studi wajib mengajukan permohonan aktif kembali kepada Kepala Kantor Admisi dan Akademik dan dilayani pada masa herregistrasi. 5. Jumlah Satuan Kredit Semester (SKS) yang bisa diambil dihitung berdasarkan pada indeks prestasi (IP) terakhir pada saat mengajukan cuti studi. 6. Pengambilan mata kuliah setelah cuti studi tergantung pada penawaran mata kuliah pada semester yang bersangkutan. M. Mahasiswa Tidak Aktif 1. Mahasiswa Tidak Aktif tidak berhak memperoleh pelayanan akademik maupun administrasi ataupun menggunakan fasilitas apapun d"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa bobot SKS Kuliah Kerja Nyata?",
+    "reference": "2 SKS",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        62
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        63
+      ]
+    ],
+    "model_response": "Bobot SKS Kuliah Kerja Nyata (KKN) adalah **2 SKS** [1][2].",
+    "sources": [
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 62,
+        "pages": [
+          62,
+          63
+        ],
+        "score": 0.03306010928961749
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 232,
+        "pages": [
+          232,
+          233
+        ],
+        "score": 0.03279569892473118
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 62,
+        "pages": [
+          62,
+          63
+        ],
+        "score": 0.032018442622950824
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 228,
+        "pages": [
+          228,
+          229
+        ],
+        "score": 0.030776515151515152
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 184,
+        "pages": [
+          184,
+          185
+        ],
+        "score": 0.030090497737556562
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 225,
+        "pages": [
+          225
+        ],
+        "score": 0.029418126757516764
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 232,
+        "pages": [
+          232,
+          233
+        ],
+        "score": 0.02797339593114241
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 229,
+        "pages": [
+          229
+        ],
+        "score": 0.027149321266968326
+      }
+    ],
+    "retrieved_context": [
+      "44 Buku Pedoman UAJY Atma Jaya Yogyakarta, maka jumlah SKS yang dapat direncanakan oleh mahasiswa pada suatu semester didasarkan pada IPS (Indeks Prestasi Semester), dengan ketentuan seperti tertera dalam Tabel A-3: Tabel A-3 Program IP Jumlah SKS yang dapat direncanakan Sarjana < 3,00 > 3,00 21 SKS 24 SKS Q. Kuliah Kerja Nyata (KKN) Berdasarkan Surat Keputusan Rektor Universitas Atma Jaya Yogyakarta nomor 108/HP/KKN/2010 tentang Peraturan Kuliah Kerja Nyata Universitas Atma Jaya Yogyakarta, KKN merupakan bentuk kegiatan akademik yang terkait dengan kegiatan Pengabdian kepada Masyarakat yang dilakukan secara interdisipliner dan intrakurikuler. Pelaksanaannya dikoordinir oleh Lembaga Penelitian dan Pengabdian pada Masyarakat (LPPM) UAJY. KKN adalah aktivitas akademik wajib UAJY yang dilaksanakan dengan bobot 2 SKS. Syarat lulus Kuliah Kerja Nyata adalah dengan nilai minimal C. LPPM UAJY m",
+      "214 Buku Pedoman UAJY Kode MK MKUN07002 Nama MK Kuliah Kerja Nyata Bobot SKS 2 SKS Prasyarat Min. 100 SKS CPL Terkait CPL 1, CPL 2, CPL 5 Deskripsi Melaksanakan program pengabdian masyarakat lintas ilmu untuk melatih kompetensi diagnosis kebutuhan sosial dan eksekusi solusi teknologi tepat guna secara humanis. Semester 7: Kode MK PSSI40704 Nama MK Praktik Profesional Industri Bobot SKS 4 SKS Prasyarat Min. 110 SKS, IPK 2.0, Diambil bersama PSSI41704, PSSI42702, PSSI43702 CPL Terkait CPL 1, CPL 2, CPL 4 Deskripsi Menjalani pengalaman kerja nyata di industri/mitra eksternal untuk mengembangkan kompetensi profesional, adaptasi lingkungan kerja, disiplin kerja, serta etika komunikasi di dunia profesional. Kode MK PSSI41704 Nama MK Analisis Bisnis dan Solusi Industri Bobot SKS 4 SKS Prasyarat Min. 110 SKS, IPK 2.0, Diambil bersama PSSI40704, PSSI42702, PSSI43702 CPL Terkait CPL 1, CPL 2, CPL ",
+      " adalah aktivitas akademik wajib UAJY yang dilaksanakan dengan bobot 2 SKS. Syarat lulus Kuliah Kerja Nyata adalah dengan nilai minimal C. LPPM UAJY mempunyai perhatian terhadap pengembangan masyarakat ekonomi lemah, sehingga konsentrasi program ditekankan dengan mengubah paradigma pembangunan (development) menjadi paradigma pemberdayaan (empowerment) yang dirancang untuk penyelesaian persoalan suatu wilayah dalam pelaksanaan kegiatan KKN. Berdasarkan pada luasnya cakupan dan dampak pengembangannya, ada dua macam KKN : 1. KKN Reguler, yang berlokasi di Jawa dan luar Jawa, 2. KKN Tematik MBKM, yang dikelola oleh Program Studi tertentu. Syarat-syarat bagi peserta Kuliah Kerja Nyata adalah : 1. Terdaftar aktif sebagai mahasiswa pada semester yang bersangkutan. 2. Telah menempuh syarat akademik yang ditentukan oleh Fakultas masing-masing. R. Tugas Akhir Tugas akhir baik Program Sarjana, Prog",
+      "ah Lapangan Bobot SKS 1 SKS Prasyarat Min. 60 SKS CPL Terkait CPL 1, CPL 3, CPL 6 Deskripsi Mempelajari operasional Living Lab industri untuk melatih kompetensi telaah fenomena korporat riil dan mengartikulasikan wawasan (insight) secara profesional. Kode MK PSSI02404 Nama MK Tata Kelola TI Bobot SKS 4 SKS Prasyarat - CPL Terkait CPL 3, CPL 6 Deskripsi Mempelajari kerangka tata kelola TI standar industri serta menerapkannya dalam studi kasus nyata untuk melatih kompetensi validasi kepatuhan tata kelola korporat, eksekusi instrumen audit, dan penyusunan dokumen kebijakan tata kelola organisasi yang berintegritas. Kode MK PSSI04403 Nama MK Keselarasan Bisnis dan TI Bobot SKS 3 SKS Prasyarat Min Nilai C PSSI08103 CPL Terkait CPL 2",
+      "1 5 3 IF25XXXXX Matakuliah Pilihan Wajib Peminatan 2 5 3 IF25XXXXX Matakuliah Pilihan Wajib Peminatan 3 5 3 Total 7 19 Semester 6 MKUN04002 Bahasa Indonesia 6 2 MKUN07002 Kuliah Kerja Nyata 6 2 MKUN01002 Pendidikan Agama 6 2 IF2528604 Proyek Pengembangan Solusi Profesional 6 4 IF2529602 Ekonomi Informatika 6 2 IF25XXXXX Matakuliah Pilihan Wajib Peminatan 4 6 3 IF25XXXXX Matakuliah Pilihan Wajib Peminatan 5 6 3 Total 7 18 Semester 7 IF2530702 Penulisan Proposal Tugas Akhir 7 3 IF25XXXXX Matakuliah Pilihan Bebas 1 7 3 IF25XXXXX Matakuliah Pilihan Bebas 2 7 3 IF25XXXXX Matakuliah Pilihan Bebas 3 7 3 IF25XXXXX Matakuliah Pilihan Bebas 4 7 3 IF25XXXXX Matakuliah Pilihan Bebas 5 7 3 Total 6 18 Semester 8 IF2531803 Kerja Praktik 8 3 IF2532806 Tugas Akhir 8 6 Total 2 9 MATAKULIAH PILIHAN PEMINATAN No Kode MK Mata Kuliah (MK) Semester Bobot SKS Software Developer (SDE) 1 IF2533503 Pemrograman Apl",
+      "pemodelan alur kerja yang sistematis dan tanggapan kolaboratif terhadap perbaikan proses bisnis. Semester 2: Kode MK MKUN03002 Nama MK Pendidikan Kewarganegaraan Bobot SKS 2 SKS Prasyarat - CPL Terkait CPL 1 Deskripsi Mempelajari peran negara dan hukum digital untuk melatih kompetensi analisis isu sosial yang inklusif dan meramu argumen kebangsaan. Kode MK MKUN04002 Nama MK Bahasa Indonesia Bobot SKS 2 SKS Prasyarat - CPL Terkait CPL 1, CPL 4 Deskripsi Mempelajari tata bahasa baku dan kaidah referensi untuk melatih kompetensi penulisan karya tulis ilmiah yang berintegritas. Kode MK PSSI03202 Nama MK Etika Profesi TI Bobot SKS 2 SKS Prasyarat - CPL Terkait CPL 1 Deskripsi Mempelajari kode etik profesi dan norma industri untuk melatih kompetensi memadukan kepatuhan hukum ke dalam praktik manajerial. Kode MK PSSI04203 Nama MK Analisis & Pemodelan Bisnis Bobot SKS 3 SKS Prasyarat Min Nilai C",
+      "is dan Solusi Industri Bobot SKS 4 SKS Prasyarat Min. 110 SKS, IPK 2.0, Diambil bersama PSSI40704, PSSI42702, PSSI43702 CPL Terkait CPL 1, CPL 2, CPL 4 Deskripsi Mempelajari inefisiensi proses bisnis, diagnosis masalah organisasi, serta pemetaan analisis kebutuhan sistem untuk merumuskan rancangan solusi digital yang bernilai tambah bagi perusahaan. Kode MK PSSI42702 Nama MK Komunikasi dan Kerjasama Profesional Bobot SKS 2 SKS Prasyarat Min. 110 SKS, IPK 2.0, Diambil bersama PSSI40704, PSSI41704, PSSI43702 CPL Terkait CPL 1, CPL 3, CPL 4 Deskripsi Mengembangkan kompetensi interpersonal, kepemimpinan lapangan, teknik presentasi bisnis, negosiasi, adaptabilitas budaya kerja, serta kolaborasi efektif dalam tim lintas fungsi. Kode MK PSSI43702 Nama MK Etika, Pelaporan & Portofolio Profesional Bobot SKS 2 SKS Prasyarat Min. 110 SKS, IPK 2.0, Diambil bersama PSSI40704, PSSI41704, PSSI42702 CPL",
+      " strategi transformasi digital yang kompetitif serta adaptasi metode kerja kolaboratif dalam organisasi berbasis teknologi. Kode MK PSSI07404 Nama MK Manajemen Proyek SI Bobot SKS 4 SKS Prasyarat - CPL Terkait CPL 1, CPL 2, CPL 5 Deskripsi Mempelajari siklus hidup proyek TI serta menerapkannya melalui simulasi perencanaan, penjadwalan, dan pengendalian proyek nyata untuk melatih kompetensi pengorganisasian sumber daya (resources) tim secara inklusif dan praktik penggunaan perangkat manajemen proyek (project management tools). Kode MK PSSI09403 Nama MK Analisis Kerentanan Sistem Bobot SKS 3 SKS Prasyarat Min Nilai C PSSI07202 CPL Terkait CPL 3 Deskripsi Mempelajari teknik deteksi kelemahan siber untuk melatih kompetensi evaluasi pelindungan keamanan (due care) dan penyusunan laporan pengujian penetrasi. Semester 5: Kode MK PSSI01503 Nama MK Intelijensi Bisnis & Visualisasi Data"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa SKS maksimal pada semester antara?",
+    "reference": "9 SKS atau 3 mata kuliah",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        68
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        69
+      ]
+    ],
+    "model_response": "SKS maksimal yang dapat ditempuh mahasiswa selama mengikuti semester antara adalah **9 SKS** (atau maksimal 3 mata kuliah) tanpa memperhatikan IPK atau IPS semester sebelumnya. [1][2]",
+    "sources": [
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 68,
+        "pages": [
+          68,
+          69
+        ],
+        "score": 0.03333333333333333
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 68,
+        "pages": [
+          68,
+          69
+        ],
+        "score": 0.03177805800756621
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 60,
+        "pages": [
+          60,
+          61
+        ],
+        "score": 0.02964426877470356
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 164,
+        "pages": [
+          164
+        ],
+        "score": 0.029083245521601686
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 70,
+        "pages": [
+          70,
+          71
+        ],
+        "score": 0.028177225029148854
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 216,
+        "pages": [
+          216,
+          217
+        ],
+        "score": 0.02792120864410021
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 178,
+        "pages": [
+          178,
+          179
+        ],
+        "score": 0.02661064425770308
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 160,
+        "pages": [
+          160,
+          161
+        ],
+        "score": 0.026120660599932594
+      }
+    ],
+    "retrieved_context": [
+      "eh setiap mahasiswa selama mengikuti semester antara adalah 9 SKS atau maksimal 3 matakuliah, tanpa memperhatikan IPK atau IPS semester sebelumnya. h. Indeks Prestasi Semester Antara tidak dapat digunakan sebagai pedoman pengambilan SKS semester regular; i. Batas minimal dan batas maksimal jumlah mahasiswa untuk setiap matakuliah ditetapkan oleh masingmasing Fakultas dengan mempertimbangkan efektivitas dan mutu proses belajar mengajar; j. Mahasiswa yang terdaftar/herregistrasi pada semester genap tahun akademik berjalan dapat mengikuti semester antara dengan membayar SPP variabel sesuai dengan ketentuan; k. Mahasiswa yang tidak terdaftar/herregistrasi pada semester genap tahun akademik berjalan dapat mengikuti semester antara dengan ketentuan wajib membayar biaya SPP tetap serta membayar SPP variabel sesuai dengan ketentuan; l. Semester Antara berlaku untuk Mahasiswa Program Sarjana kecu",
+      " tenaga pengajar dan beban penyelenggaraan program lembaga dinyatakan dalam satuan kredit semester. b. Program semester antara merupakan program yang berorientasi kepada pemenuhan kebutuhan mahasiswa dalam menyelesaikan studinya sesuai dengan kemampuan yang dimiliki. c. Program semester antara dilaksanakan setahun sekali di antara semester genap dan semester gasal. d. Perkuliahan semester antara diselenggarakan setelah semester genap pada setiap tahunnya; e. Matakuliah yang ditawarkan dalam semester antara ditetapkan oleh masing-masing Fakultas; f. Semester antara untuk mengulang mata kuliah yang pernah ditempuh dan tidak diperkenankan untuk mengambil mata kuliah baru (belum pernah ditempuh); g. Jumlah kredit maksimal yang dapat ditempuh oleh setiap mahasiswa selama mengikuti semester antara adalah 9 SKS atau maksimal 3 matakuliah, tanpa memperhatikan IPK atau IPS semester sebelumnya. h.",
+      "studi mahasiswa, beban kerja dosen, pengalaman belajar, dan beban penyelenggaraan program. b. Perencanaan Beban Studi adalah penyusunan program akademik oleh mahasiswa dengan bimbingan Pembimbing Akademik berdasarkan syarat dan peraturan yang berlaku. c. Beban Kredit Semester adalah jumlah SKS maksimal yang dapat diambil mahasiswa dalam satu semester. 1) Pada semester pertama, setiap mahasiswa baru wajib mengambil sejumlah mata kuliah yang telah ditentukan oleh Fakultas masing-masing. 2) Beban kredit semester mahasiswa ditentukan atas dasar Indeks Prestasi (IP) studi mahasiswa pada semester sebelumnya. 3) IP adalah bilangan yang menunjukkan tingkat keberhasilan mahasiswa secara kuantitatif yang merupakan jumlah kumulatif dari perkalian kredit (K) dan bobot nilai (N) dari tiap mata kuliah dibagi dengan jumlah kredit semester yang direncanakan ( Σ K). I = Σ( KN ) Σ K Berdasarkan SK Rektor ",
+      "146 Buku Pedoman UAJY Sem. Kode MK. Nama Mata Kuliah SKS Total Prasyarat STIN58805 Tugas Akhir 5 IPK minimal 2,26 - Jumlah nilai D maksimal 25% dari seluruh mata kuliah yang telah diambil. - Nilai Pancasila, Agama, Pendidikan Kewarganegaraan, Bahasa Indonesia minimal C (*) Prasyarat diatur tersendiri (**) Syarat Kerja Praktik/ Magang: a. Telah menempuh minimal 90 SKS b. Telah mengikuti seminar (ujian) Kerja Praktik minimal 2 kali dalam waktu yang berbeda untuk 2 perusahaan yang berbeda c. Telah mengikuti sosialisasi Kerja Praktik yang diselenggarakan PSTI UAJY d. Pelaksanaan Kerja Praktik paling cepat setelah Ujian Akhir Semester kelima sejak pertama kali mahasiswa terdaftar Mata kuliah semester gasal akan ditawarkan pada semester gasal, dan mata kuliah semester genap akan ditawarkan pada semester genap. Pada beberapa mata kuliah, atas beberapa pertimbangan diputuskan untuk dibuka pada s",
+      "kan tinggi dan menerapkan sistem penjaminan mutu internal dan eksternal. 4. Persyaratan Persyaratan mahasiswa UAJY untuk dapat mendaftarkan diri mengikuti program Fast Track S1S2 UAJY sebagai berikut : - Mahasiswa telah menempuh paling sedikit 5 semester pada program Sarjana dan lulus paling sedikit 100 SKS dengan IPK paling rendah 3,25 dan nilai minimum C - Program studi yang terkait dapat menetapkan jumlah SKS lulus lebih banyak dari 100 SKS atas ijin Universitas yang dituangkan dalam Surat Edaran Wakil Rektor Bidang Akademik. - Mahasiswa maksimal berada di semester VII (tercatat sebagai mahasiswa program fast track S1-S2 UAJY pada semester VIII) - Mahasiswa bersedia menandatangani surat pernyataan bermeterai yang telah disiapkan oleh Universitas sebagai mahasiswa peserta program fast track S1-S2 UAJY - Mahasiswa dapat mengikuti Fast Track mulai semester VII (Pendaftaran di semester VI",
+      "eban studi 144 SKS yang dirancang untuk mendukung pencapaian kompetensi lulusan secara terintegrasi. Masa studi standar Program Sarjana S1 Sistem Informasi adalah 8 semester dengan beban studi minimal 144 SKS, terdiri dari 132 SKS mata kuliah wajib dan 12 SKS mata kuliah pilihan. Mahasiswa dimungkinkan menyelesaikan studi lebih cepat, paling singkat 7 semester, atau paling lama 14 semester sesuai dengan peraturan akademik UAJY. Distribusi beban SKS per semester dirancang secara proporsional agar beban belajar mahasiswa merata dan mendukung pencapaian Capaian Pembelajaran Lulusan (CPL) secara bertahap. Mata kuliah pilihan yang terdiri dari mata kuliah konsentrasi Digital Business Strategy dan Cybersecurity Governance. Kedua konsentrasi tersebut menjadi kekhasan kurikulum Prodi Sistem Informasi UAJY. Semester 1 No Kode MK Nama Mata Kuliah SKS Prasyarat CPL Terkait 1 MKUN01002 Pendidikan Ag",
+      "aran, yaitu mata kuliah pilihan tatap muka dengan beban 3 SKS atau mata kuliah dalam bentuk pembelajaran eksperiensial dengan beban 2 SKS. Pelaksanaan kegiatan pembelajaran eksperiensial diatur dalam pedoman secara terpisah. MTIN01103 Statistik dan Analisis Multivariat MTIN02103 Pemodelan Sistem dan Penelitian Operational MTIN03103 Data Mining dan Business Intelligence Semester 1 12 SKS MTIN04103 Rekayasa Rantai Pasok MTIN05203 Rekayasa Nilai MTIN06203 Pengukuran dan Manajemen Kinerja MTIN07203 Manajemen Proyek Semester 2 12 SKS MTIN08203 Metodologi Penelitian MTINXY303 Mata kuliah pilihan 1 MTINXY30Z Mata kuliah pilihan 2 MTIN09301 Seminar Proposal Tesis Semester 3 6 atau 7 SKS MTIN10406 Tesis Semester 4 6 SKS Lulus minimal B Advance IE tools (9 SKS, 25% atau 24%) Advance IE Science and Design (17 atau 18 SKS, 47% atau 49%) Thesis series (4 SKS, 11%) Thesis (6 SKS, 17% atau 16%) Gambar ",
+      "e Design Sebanyak 10 sks Experiential Learning Sebanyak 14 sks Experiential Learning sebanyak 14 sks General Education Sebanyak 10 sks General Education sebanyak 10 sks Total 144 sks 3.1. Pembagian Mata Kuliah Per Semester Pembagian Mata Kuliah dalam kurikulum OBE tertamplil pada Tabel 3. Tabel 3. Pembagian Mata Kuliah tiap Semester pada Kurikulum OBE Sem. Kode MK. Nama Mata Kuliah SKS Total Prasyarat 1 STIN01103 Matematika 1 3 18 STIN02103 Fisika Dasar 3 STIN03101 Praktikum Fisika Dasar 1 STIN04103 Kimia 3 STIN05102 Pengantar Teknik Industri 2 STIN06102 Material Teknik 2 STIN07102 Menggambar Teknik 2 MKUN01002 Pendidikan Agama 2"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Siapa juara Piala Dunia 2022?",
+    "reference": "Menyatakan informasi tidak ditemukan",
+    "relevant": [],
+    "model_response": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "sources": [
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 158,
+        "pages": [
+          158,
+          159
+        ],
+        "score": 0.028814262023217248
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 32,
+        "pages": [
+          32
+        ],
+        "score": 0.028298204527712725
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 81,
+        "pages": [
+          81
+        ],
+        "score": 0.02738970588235294
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 90,
+        "pages": [
+          90
+        ],
+        "score": 0.027071520029266508
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 266,
+        "pages": [
+          266,
+          267
+        ],
+        "score": 0.016666666666666666
+      },
+      {
+        "source": "Pedoman-Skripsi-2024-v1.pdf",
+        "page": 19,
+        "pages": [
+          19
+        ],
+        "score": 0.016666666666666666
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 266,
+        "pages": [
+          266,
+          267
+        ],
+        "score": 0.01639344262295082
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 66,
+        "pages": [
+          66,
+          67
+        ],
+        "score": 0.016129032258064516
+      }
+    ],
+    "retrieved_context": [
+      "bi dengan etos kerja yang unggul untuk memberikan kontribusi pada keberlanjutan kehidupan. 2. Capaian Pembelajaran Lulusan (Student Learning Outcome) Perumusan CPL (Capaian Pembelajaran Lulusan) bersumber pada Kerangka Kualifikasi Nasional Indonesia (KKNI) level 6, Kurikulum Inti Program Sarjana Teknik Industri 2022 Badan Kerjasama Penyelenggara Pendidikan Tinggi Teknik Industri Indonesia (BKSTI), dan Kompetensi Lulusan Program Sarjana Pendidikan Tinggi Teknik menurut Indonesian Accreditation Board for Engineering Education (IABEE), dan Panduan Kurikulum 2024 UAJY. Sembilan CPL untuk mewujudkan profil lulusan sarjana Teknik Industri terdiri dari 4 CPL kompetensi keilmuan dan 5 CPL kompetensi umum, seperti ditunjukkan pada Tabel dibawah. Kompetensi keilmuan level 1 mencakup pemahaman menyeluruh dan penerapan, kompetensi keilmuan level 2 mencakup analisis dan evaluasi, sedangkan kompetensi",
+      "31 | Pedoman Magang Program Studi Sistem Informasi UAJY Laporan Magang Laporan ini telah diperiksa dan disetujui Pada tanggal : 22 November 2022 Oleh: Dosen Pembimbing Pembimbing Lapangan Nama dosen pembimbing Nama Pembimbing lapangan",
+      "Program Pendidikan 63 Menimbang : bahwa dengan adanya perubahan ketentuan mengenai masa studi mahasiswa di Universitas Atma Jaya Yogyakarta, perlu diadakan perubahan Tarif SPP dan SPP Variabel untuk Tahun Akademik (TA) 2023/2024 sebagaimana diusulkan dalam Surat Wakil Rektor I Nomor 158/Reg/Aka/KAA/WR I/2022 tanggal 15 September 2022 guna ditetapkan dengan Keputusan; Mengingat : 1. Statuta Universitas Atma Jaya Yogyakarta; 2. SK Rektor Nomor 120/HP/AKD/2020 tentang Pemutusan Mahasiswa Program Sarjana (S1) Universitas Atma Jaya Yogyakarta Setelah 6 (Enam) Tahun; 3. SK Rektor Nomor 121/HP/DO.REV/2020 tentang Perubahan Ketentuan Pemutusan Hak Studi Mahasiswa Program Pascasarjana Universitas Atma Jaya Yogyakarta; MEMUTUSKAN : Menetapkan : Kesatu : (1) Tarif SPP Tetap dan SPP Variabel untuk Program Sarjana tidak mengalami kenaikan selama 4 (empat) Tahun Akademik. (2) Program Magister tidak me",
+      "ram studi dan dokumen lainnya ke email: kaa.registrasi@uajy.ac.id 4) Keputusan mengenai informasi mata kuliah yang dapat ditransfer disampaikan secara tertulis. 5) Dikenakan biaya administrasi sesuai dengan ketentuan Universitas untuk mahasiswa baru Keempat : Pindah Kuliah dari Perguruan Tinggi Luar Negeri : a. Prosedur dan persyaratan pindahan dari Perguruan Tinggi luar negeri sama seperti pindahan dari Perguruan Tinggi dalam negeri. b. Transfer kredit akan diatur secara khusus disesuaikan dengan system kredit Perguruan Tinggi di negara asal. c. Bagi mahasiswa Warga Negara Asing (WNA) diwajibkan membayar lunas Biaya Pendidikan Mahasiswa Baru sebelum registrasi guna mendapat ijin belajar dan telex visa. Kelima : Program Magister mulai TA 2022/2023 tidak menerima mahasiswa pindah kuliah. Keenam : Dengan ditetapkannya Keputusan ini, Keputusan Rektor Nomor 58/HP/2007 tentang Penerimaan Maha",
+      "ita Salim (Institusi: PT. Djarum Kudus, Tbk.) 19. Rani Paramita (Institusi: PT. Santos Jaya Abadi) 20. Dadik Arya Perwira (Institusi: PT. Duta Arya Pratama) 21. Ismu Achmad Widodo (Institusi: UPT Pemadam Kebakaran Kab. Sleman) 22. Prof. Dr. Ismail Khalil Ibrahim (Institusi :Institut of Telecooperation Johannes Kepler University Linz Austria) 23. Ir. Insap Santoso, M.Sc., Ph.D. (Institusi: Universitas Gadjah Mada) 24. Dicky Basya (Institusi : PT. Microsoft Indonesia) 25. Herizon (Institusi : PT. TÜV International Indonesia, TÜV Rheinland Group) 26. Fuad Abdullah (Institusi : Garuda Maintenance Facility AeroAsia) 27. Andrianto Gani (Institusi : PT. Intermedia, Jakarta) 28. Eddy Setiawan (Institusi : PT. Erijaya Karsamitra) 29. Romanus Tory Kusumantoro, MM (Institusi : PT. Bank Mandiri Persero, Tbk) 30. Adrianto Gani (Institusi : Praktisi Web 2.O, CEO, PT Intimedia Jakarta) 31. A. Mardjuki ",
+      "vin, rumus Lame, Hair rule of thumb, dll. ▪ Jika menggunakan teknik wawancara, jelaskan dengan detil siapa saja yang akan diwawancarai. Penentuan siapa saja yang akan diwawancarai harus tepat dan disertai dengan justifikasinya. Sebagai contoh: jika topik skripsi melakukan evaluasi tata kelola TI, yang akan diwawancarai adalah semua kepala departemen yang ada di perusahaan dan top manajer (bukan hanya staf, karena staf tidak akan memahami tentang tata kelola TI).",
+      "sumantoro, MM (Institusi : PT. Bank Mandiri Persero, Tbk) 30. Adrianto Gani (Institusi : Praktisi Web 2.O, CEO, PT Intimedia Jakarta) 31. A. Mardjuki (Institusi : Education Country Manager, PT Oracle Indonesia) 32. Yudi Adicawarman (Institusi : Education Account Manager, PT Oracle Indonesia) 33. Komang Juli Sapta Putra H. (Institusi : Microsoft Innovation Centre, Yogyakarta) 34. Julius Fenata (Institusi : Microsoft Indonesia) 35. Narenda Wicaksono (Institusi : Nokia South East Asia) 36. On Lee (Institusi : PT Global Digital Prima, Djarum Group) 37. Leontinus Alpha Edison (Institusi: Tokopedia) 38. Eka Wirya (Institusi: Tokopedia) 39. Ranu Prasetyo (Institusi: Tokopedia) 40. Meiditomo Sutyarjoko (Institusi: PT Broadband Broadcast Satellite Indonesia) 41. Daniel Adhinugraha (Institusi: PT Adicipta Carsani Ekakarya) 42. Rolly Wijaya K (Institusi: PT Asusindo Servistama) 43. Angky Anggodo (I",
+      "sing selain bahasa inggris atau bahasa isyarat dengan ketentuan minimal lulus level 1, skor minimal 70 (berlaku 2 tahun). 3) Syarat yudisium untuk mahasiswa program kelas internasional wajib mengumpulkan sertifikat/hasil kemampuan tes bahasa inggris dengan skor mengikuti aturan program studi masing-masing yang sudah ditentukan. 4) Persyaratan kemampuan Bahasa ini mulai berlaku untuk mahasiswa yang akan yudisium pada bulan September 2026. 5) Syarat yudisium untuk mahasiswa Program Studi Profesi wajib mengumpulkan sertifikat/hasil kemampuan tes bahasa inggris dengan skor mengikuti aturan program studi. 6) Lulus MPK (Mata kuliah Pengembangan Kepribadian) dengan nilai minimal C.sesui dengan SK Rektor No. 154/LA/Per/2023 tanggal 1 September 2023 Mata kuliah Pengembangan Kepribadian tersebut adalah No. Kode Mata Kuliah Mata Kuliah 1 MKUN01002 Agama 2 MKUN02002 Pancasila 3 MKUN03002 Kewarganega"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa harga kos di sekitar kampus?",
+    "reference": "Menyatakan informasi tidak ditemukan",
+    "relevant": [],
+    "model_response": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "sources": [
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 154,
+        "pages": [
+          154,
+          155
+        ],
+        "score": 0.03333333333333333
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 150,
+        "pages": [
+          150,
+          151
+        ],
+        "score": 0.028588564574170333
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 129,
+        "pages": [
+          129
+        ],
+        "score": 0.028083267871170464
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 168,
+        "pages": [
+          168,
+          169
+        ],
+        "score": 0.027912386121341344
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 129,
+        "pages": [
+          129
+        ],
+        "score": 0.026171741361614778
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 154,
+        "pages": [
+          154,
+          155
+        ],
+        "score": 0.023399014778325122
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 129,
+        "pages": [
+          129
+        ],
+        "score": 0.02325895875591616
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 270,
+        "pages": [
+          270,
+          271
+        ],
+        "score": 0.01639344262295082
+      }
+    ],
+    "retrieved_context": [
+      " penerima beasiswa namun berkomitmen untuk berkembang melalui pendampingan berbasis asrama juga diberi kesempatan. Mereka akan didampingi selama 4 semester dengan program berjenjang-sistematik untuk mengasah keterampilan, karakter, intelektualitas, komitmen sosial dan sipiritualitas. Mereka akan didampingi oleh seorang pamong utama (bruder) dan 2 orang pamong pendamping. Aktivitas dilakukan di dalam dan sekitar asrama, kampus dan luar kampus. Minat dan bakat mahasiswa akan diamati dan dikembangkan sesuai dengan keunikan masing-masing melalui pendampingan, pengembangan dan pelayanan yang terhubung dengan aneka UKM dan Komunitas di dalam kampus, LPPM, CM dan relasi eksternal. Biaya asrama lebih murah daripada biaya kos di sekitar kampus. Aktivitas pendampingan dibebankan bersama (mahasiswa dan UAJY) sesuai dengan ketentuan yang berlaku dan kesepakatan bersama. Pengelolaan asrama bersifat m",
+      "KN. 3. Surat keterangan dari Rumah Sakit tempat perawatan (Medical Record). 4. Kwitansi pembayaran asli dari Rumah Sakit. 5. Pengurusan dilakukan secepatnya paling lambat 30 hari setelah kejadian di Sekretariat LPPM Kampus II Gedung Slamet Rijadi Lt. 1, Jln. Babarsari No. 44 Yogyakarta. 3. DANA KESETIAKAWANAN MAHASISWA (DKM) Universitas Atma Jaya Yogyakarta menyediakan Dana Kesetiakawanan Mahasiswa (DKM) bagi para mahasiswa yang mengalami kecelakaan lalu-lintas maupun kecelakaan lain. Perlindungan diberikan selama 24 jam di mana pun berada. Dana Kesehatan dan Kecelakaan Mahasiswa meliputi: 1. Santunan Kecelakaan (Meninggal Dunia, Biaya Rawat Inap, Cacat Tetap). 2. Santunan rawat jalan Syarat-syarat pengajuan: a. Fotokopi Kartu Mahasiswa yang masih berlaku. b. Surat keterangan medis (Medical Record).dari Rumah Sakit tempat rawat jalan c. Kwitansi pembayaran asli dari Rumah Sakit. d. Nomor",
+      "Fasilitas dan Pelayanan Mahasiswa 111 FASILITAS DAN PELAYANAN MAHASISWA PERPUSTAKAAN (Terakreditasi A) 1. Pengertian Perpustakaan perguruan tinggi merupakan unsur penunjang perguruan tinggi, yang bersama-sama dengan unsur penunjang lainnya, berperan serta dalam melaksanakan visi dan misi perguruan tingginya. 2. Pelayanan Koleksi Pelayanan koleksi ada di 2 (dua) lokasi yaitu : Gedung Perpustakaan Pusat Jl. Babarsari 5-6. Yogyakarta dan Gedung Alfonsus Kampus I (Jl. Mrican Baru No.28) 3. Jumlah dan waktu peminjaman Jumlah maksimal buku yang dapat dipinjam di semua kampus diatur sebagai berikut : Mahasiswa Sarjana (S1) dan Pendidikan Profesi : 6 buku/1 minggu Mahasiswa skripsi : 6 buku/2 minggu Mahasiswa Magister (S2) : 8 buku/2 minggu Mahasiswa Doktor (S3) : 8 buku/4 minggu Student exchange : 6 buku/4 minggu Jumlah koleksi e-book yang dapat dipinjam melalui situs kuliah: Mahasiswa : 15 e-b",
+      "tal dan human error. STIN29401 – Praktikum Ergonomika (Ergonomics Laboratory) Mata kuliah ini memfasilitasi mahasiswa untuk melakukan praktik pengukuran antropometri, pengukuran fisiologi kerja, analisis biomekanika kerja dan pengangkatan manual, perancangan berbasis ergonomi, analisis dan perancangan metode kerja (faktor lingkungan fisik). Mahasiswa juga diharapkan mampu menilai aspek ergonomi dalam sistem kerja. STIN30402 - Analisis Biaya (Cost Analysis) Cakupan materi dalam mata kuliah ini adalah konsep dan klasifikasi biaya, pengenalan laporan keuangan, analisis titik impas, kalukasi harga pokok, kalkulasi biaya pesanan, dan kalkulasi biaya proses. STIN31403 – Statistika Inferensial (Inferential Statistics) Cakupan materi dalam mata kuliah ini adalah aktivitas pada statistika inferensial meliputi: estimasi parameter dan pengujian hipotesis baik dua populasi maupun lebih dari 2 popula",
+      " kepada : . Mahasiswa cuti kuliah. . Mahasiswa pindah kuliah . Wisuda 7. Waktu dan Tempat Layanan Perpustakaan Kampus Mrican Jl. Mrican Baru 28 Yogyakarta, telp (0274) 514319 ext 1051 Pelayanan sirkulasi dan Pelayanan Referensi Senin – Jumat : 08.00 s.d. 19.00 WIB",
+      "vitas pendampingan dibebankan bersama (mahasiswa dan UAJY) sesuai dengan ketentuan yang berlaku dan kesepakatan bersama. Pengelolaan asrama bersifat mandiri (self-sufficient), sedangkan gedung dan fasilitas disediakan oleh UAJY dengan biaya murah. Secara periodik, perkembangan mahasiswa diamati dan akan ditanya keberlanjutannya bila yang bersangkutan tidak menunjukkan perkembangan kepribadian yang berarti. Penyelenggaraan asrama puteri bekerjasama dengan Ibu Andayani Budi Lestari (alumnus FBE UAJY) dan PT Interskala Mandiri Indonesia. Asrama puteri yang berlokasi di luar kampus (10-15 menit bersepeda motor) ini bersifat gratis terutama untuk penerima beasiswa dari kalangan yang secara ekonomi membutuhkan. Mereka akan dibentuk menjadi lulusan yang cerdas, mandiri dan berkarakter. Karakter ini akan diisi dengan nilai-nilai Keatmajayaan dan Laudato Si’. Mereka akan didampingi oleh para pamo",
+      "wa Doktor (S3) : 8 buku/4 minggu Student exchange : 6 buku/4 minggu Jumlah koleksi e-book yang dapat dipinjam melalui situs kuliah: Mahasiswa : 15 e-books / 1 semester 4. Layanan Atma Jogja Lib Layanan Atma Jogja Lib merupakan ekosistem industri Buku Digital dengan memanfaatkan teknologi untuk meningkatkan potensi kegemaran mahasiswa dalam membaca dimana memadukan teknologi dan literasi untuk memberikan pengalaman membaca yang lebih mudah di era digital sehingga pengguna dapat membaca dari mana saja dan kapan saja 5. Layanan Mandiri berbasis RFID Layanan sirkulasi perpustakaan pusat dilengkapi dengan peminjaman mandiri berbasis RFID untuk layanan peminjaman/self loan service. 6. Layanan Bebas Pustaka Surat keterangan bebas pustaka diberikan kepada : . Mahasiswa cuti kuliah. . Mahasiswa pindah kuliah . Wisuda 7. Waktu dan Tempat Layanan Perpustakaan Kampus Mrican Jl. Mrican Baru 28 Yogyak",
+      "utuhkan untuk melanjutkan studi, atau study exchange ke luar negeri atau melamar Double Degree. KPBB menyelenggarakan pelatihan IELTS supaya peserta bisa mempersiapkan diri lebih baik untuk menghadapi tes IELTS dengan skor yang dibutuhkan. 4. PROGRAM BAHASA INDONESIA BAGI PENUTUR ASING (PROGRAM BIPA) Selain kelima program bahasa asing di atas, mulai bulan September 2008 KPBB UAJY bekerjasama dengan Departemen Pendidikan Nasional menyelenggarakan program Bahasa Indonesia untuk Penutur Asing (BIPA). Program ini bertujuan untuk membantu mahasiswa asing baik yang belajar di Universitas Atma Jaya Yogyakarta (UAJY) maupun di Perguruan Tinggi Yogyakarta lainnya. Keistimewaan program ini adalah mahasiswa diajak untuk mengenal bahasa dan budaya Indonesia baik dengan langsung melakukan aktivitas di lingkungan masyarakat sekitar kampus maupun dengan melakukan kunjungan ke tempat-tempat tertentu sep"
+    ],
+    "correctness": 5,
+    "grounding": 5
+  },
+  {
+    "question": "Berapa minimalnya?",
+    "reference": "Meminta klarifikasi",
+    "relevant": [],
+    "model_response": "Pertanyaan Anda tidak spesifik. Mohon klarifikasi minimal apa yang Anda maksud (mis. minimal IPK, minimal SKS, minimal departemen mitra, dll).",
+    "sources": [
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 11,
+        "pages": [
+          11
+        ],
+        "score": 0.02638888888888889
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 28,
+        "pages": [
+          28,
+          29
+        ],
+        "score": 0.016666666666666666
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 2,
+        "pages": [
+          2
+        ],
+        "score": 0.016666666666666666
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 260,
+        "pages": [
+          260
+        ],
+        "score": 0.01639344262295082
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 2,
+        "pages": [
+          2
+        ],
+        "score": 0.01639344262295082
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 28,
+        "pages": [
+          28,
+          29
+        ],
+        "score": 0.016129032258064516
+      },
+      {
+        "source": "Pedoman-Magang-2025-v1.pdf",
+        "page": 2,
+        "pages": [
+          2
+        ],
+        "score": 0.016129032258064516
+      },
+      {
+        "source": "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        "page": 188,
+        "pages": [
+          188
+        ],
+        "score": 0.015873015873015872
+      }
+    ],
+    "retrieved_context": [
+      "berkaitan dengan analisis proses bisnis, digitalisasi, analisis sistem informasi, e-marketing (seperti social media marketing, digital marketing, content creator), audit, pembangunan perangkat lunak (software development), perancangan perangkat lunak (software desain), pengujian perangkat lunak (software testing), UI/UX designer 4. Dari sisi organisasi: mitra magang mempunyai minimal 3 departemen yang berbeda yang dibuktikan melalui struktur organisasi. 5. Tidak diperbolehkan jenis mitra usaha perorangan (PO/UD/Toko/Kios), Firma (Fa), Koperasi, Pendidikan dasar dan menengah, LSM, Lembaga keagamaan (tempat ibadah).",
+      "n program studi Program Doktor minimal: 1. Menguasai filosofi keilmuan bidang ilmu pengetahuan dan keterampilan tertentu, dan 2. Mampu melakukan pendalaman dan perluasan ilmu pengetahuan dan teknologi melalui riset atau penciptaan karya orisinal dan teruji Mahasiswa program doktor, dinyatakan lulus jika telah menempuh seluruh beban belajar yang ditetapkan dan memiliki capaian pembelajaran lulusan yang ditargetkan oleh program studi dengan Indeks Prestasi Kumulatif sesuai dengan yang ditetapkan Program Studi.",
+      "1 | Pedoman Magang Program Studi Sistem Informasi UAJY KATA PENGANTAR Magang atau Praktik Kerja Lapangan dalam program magang adalah suatu bentuk proses belajar yang dilaksanakan oleh Program Studi Sistem Informasi, Fakultas Teknologi Industri, Universitas Atma Jaya Yogyakarta bersama dengan mitra magang yang telah bekerjasama. Sebagai sebuah mata kuliah, magang ini diharapkan akan melengkapi kompetensi mahasiswa berupa keterampilan praktik dan etos kerja yang sesuai dengan tuntutan dunia kerja. Dengan magang ini diharapkan juga akan tercapai link and match antara Sistem Informasi UAJY sebagai lembaga pendidikan dengan dunia usaha dan instansi pemerintah sebagai pihak-pihak yang akan menggunakan lulusan dari lembaga pendidikan tinggi. Sebagai lembaga pendidikan, Sistem Informasi UAJY tidak akan bisa memberikan kompetensi praktis yang sesuai dengan kebutuhan dunia kerja. Sehingga kepeduli",
+      "OEFL minimal 500 atau skor IELTS minimal 5,5. 2. Memperoleh Indeks Prestasi Kumulatif (IPK) minimal 3,5. 3. Menyelesaikan minimal 48 SKS dalam masa studi. 4. Mengikuti dan menyampaikan materi dalam satu seminar internasional. 5. Memiliki minimal satu publikasi di jurnal internasional bereputasi. 6. Lulus ujian disertasi dengan nilai minimal B. 7. Menyelesaikan masa studi dalam jangka waktu minimal 3 tahun (6 semester). Dengan memenuhi persyaratan ini, mahasiswa diharapkan dapat menyelesaikan studi doktoral dengan kompetensi yang tinggi, serta siap berkontribusi dalam pengembangan ilmu pengetahuan dan teknologi di tingkat nasional maupun internasional.",
+      "ai lembaga pendidikan, Sistem Informasi UAJY tidak akan bisa memberikan kompetensi praktis yang sesuai dengan kebutuhan dunia kerja. Sehingga kepedulian pelaku usaha dan instansi pemerintah dalam program magang untuk berperan serta dalam kegiatan magang mahasiswa Sistem Informasi UAJY sangat diharapkan agar tercapainya tujuan magang tersebut. Lebih daripada itu, peran serta pelaku usaha dan instansi pemerintah sebagai mitra magang juga diharapkan dalam pengembangan kurikulum serta proses pembelajaran di Sistem Informasi UAJY melalui evaluasi kompetensi mahasiswa magang. Dengan melakukan evaluasi, diharapkan kesamaan pandangan mengenai suatu keahlian yang sama-sama ingin dituju oleh perguruan tinggi dan mitra magang dapat tercapai. Terakhir, kami mengucapkan terima kasih kepada dunia usaha dan instansi pemerintah yang telah ikut menyukseskan program magang ini dengan bersedia menerima mah",
+      "s. Kompetensi utama lulusan program studi program magister minimal menguasai teori bidang pengetahuan tertentu untuk mengembangkan ilmu pengetahuan dan teknologi melalui riset atau penciptaan karya inovatif Mahasiswa program magister, dinyatakan lulus jika telah menempuh seluruh beban belajar yang ditetapkan dan memiliki capaian pembelajaran lulusan yang ditargetkan oleh program studi dengan Indeks Prestasi Kumulatif sesuai dengan yang ditetapkan Program Studi. 3. Program Doktor Beban belajar dan Masa Tempuh Kurikulum pada program doktor dirancang selama 6 (enam) semester. Mahasiswa pada program doktor wajib diberikan tugas akhir dalam bentuk disertasi, prototipe, proyek, atau bentuk tugas akhir lainnya yang sejenis. Kompetensi utama lulusan program studi Program Doktor minimal: 1. Menguasai filosofi keilmuan bidang ilmu pengetahuan dan keterampilan tertentu, dan 2. Mampu melakukan penda",
+      " kami mengucapkan terima kasih kepada dunia usaha dan instansi pemerintah yang telah ikut menyukseskan program magang ini dengan bersedia menerima mahasiswa peserta magang Sistem Informasi UAJY dan memberikan bimbingan kepada mahasiswa selama pelaksanaan program magang. Semoga kerjasama ini dapat berjalan secara berkesinambungan. Yogyakarta, 25 Juni 2025 Ketua Program Studi Sistem Informasi Julius Galih Prima Negara, S.Kom., S.A.P, M.Kom.",
+      "bagai prasyarat P2SP AIE 4 IF2552503 Metode Numerik Min. lulus 80 SKS Wajib peminatan AIE 5 IF2553503 Statistika Inferensial Min. lulus 80 SKS Wajib peminatan AIE 6 IF2554603 Matematika Pembelajaran Mesin Min. lulus 80 SKS 7 IF2555603 Pemrosesan Bahasa Alami Min. lulus 80 SKS 8 IF2556603 Kecerdasan Hibrida Min. lulus 80 SKS, lulus Pengantar Kecerdasan Buatan min. D 9 IF2557603 Pengenalan Pola Min. lulus 80 SKS, lulus Aljabar Linier min. D 10 IF2558603 Pengolahan Citra Digital Min. lulus 80 SKS, lulus Aljabar Linier min. D Security Engineer (SCE) 1 IF2559503 Keamanan Jaringan Min. lulus 80 SKS, lulus Dasar Keamanan Sistem min. D Wajib sebagai prasyarat P2SP SCE 2 IF2560503 Peretasan Etis Min. lulus 80 SKS, lulus Dasar Keamanan Sistem min. D Wajib sebagai prasyarat P2SP SCE 3 IF2561503 Kriptografi Min. lulus 80 SKS, lulus Dasar Keamanan Sistem min. D Wajib sebagai prasyarat P2SP SCE"
+    ],
+    "correctness": 1,
+    "grounding": 4
+  }
+]

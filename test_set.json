@@ -1,0 +1,207 @@
+[
+  {
+    "question": "Berapa SKS minimal untuk mendaftar magang?",
+    "reference": "125 SKS",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        8
+      ]
+    ]
+  },
+  {
+    "question": "Berapa kali bimbingan magang dengan dosen pembimbing?",
+    "reference": "8 kali",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        8
+      ]
+    ]
+  },
+  {
+    "question": "Berapa jam kerja minimal magang?",
+    "reference": "720 jam",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        12
+      ]
+    ]
+  },
+  {
+    "question": "Apakah boleh magang di toko atau usaha perorangan?",
+    "reference": "Tidak boleh",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        11
+      ]
+    ]
+  },
+  {
+    "question": "Berapa bobot nilai pembimbing lapangan pada magang reguler?",
+    "reference": "80%",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        21
+      ]
+    ]
+  },
+  {
+    "question": "Berapa durasi video testimoni pembimbing lapangan?",
+    "reference": "3-5 menit",
+    "relevant": [
+      [
+        "Pedoman-Magang-2025-v1.pdf",
+        24
+      ]
+    ]
+  },
+  {
+    "question": "Berapa IPK minimal untuk mengambil Tugas Akhir?",
+    "reference": "2,25",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        5
+      ]
+    ]
+  },
+  {
+    "question": "Berapa batas kemiripan naskah skripsi untuk pendadaran?",
+    "reference": "Maksimal 25%",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        10
+      ]
+    ]
+  },
+  {
+    "question": "Berapa lama waktu revisi setelah sidang pendadaran?",
+    "reference": "Maksimal dua minggu",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        11
+      ]
+    ]
+  },
+  {
+    "question": "Berapa jumlah kata maksimum abstrak skripsi?",
+    "reference": "200 kata",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        12
+      ]
+    ]
+  },
+  {
+    "question": "Berapa jumlah minimal referensi skripsi?",
+    "reference": "15, dengan 80% dari jurnal",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        22
+      ]
+    ]
+  },
+  {
+    "question": "Font apa yang dipakai untuk menulis skripsi?",
+    "reference": "Calibri",
+    "relevant": [
+      [
+        "Pedoman-Skripsi-2024-v1.pdf",
+        26
+      ]
+    ]
+  },
+  {
+    "question": "Berapa semester maksimal cuti studi mahasiswa sarjana?",
+    "reference": "2 semester",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        44
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        45
+      ]
+    ]
+  },
+  {
+    "question": "Berapa persen kehadiran minimal untuk ikut UAS?",
+    "reference": "75%",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        54
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        55
+      ]
+    ]
+  },
+  {
+    "question": "Berapa SKS yang bisa diambil mahasiswa sarjana dengan IP di atas 3,00?",
+    "reference": "24 SKS",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        62
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        63
+      ]
+    ]
+  },
+  {
+    "question": "Berapa bobot SKS Kuliah Kerja Nyata?",
+    "reference": "2 SKS",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        62
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        63
+      ]
+    ]
+  },
+  {
+    "question": "Berapa SKS maksimal pada semester antara?",
+    "reference": "9 SKS atau 3 mata kuliah",
+    "relevant": [
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        68
+      ],
+      [
+        "Pedoman_Akademik_Fakultas_Teknologi_Industri_UAJY_2026-2027.pdf",
+        69
+      ]
+    ]
+  },
+  {
+    "question": "Siapa juara Piala Dunia 2022?",
+    "reference": "Menyatakan informasi tidak ditemukan",
+    "relevant": []
+  },
+  {
+    "question": "Berapa harga kos di sekitar kampus?",
+    "reference": "Menyatakan informasi tidak ditemukan",
+    "relevant": []
+  },
+  {
+    "question": "Berapa minimalnya?",
+    "reference": "Meminta klarifikasi",
+    "relevant": []
+  }
+]

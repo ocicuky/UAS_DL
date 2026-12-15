@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence-transformers
+faiss-cpu
+h5py
+groq
+numpy
+streamlit
+rank_bm25
